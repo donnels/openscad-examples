@@ -41,6 +41,7 @@ module adapter(){
 }
 
 module pinHanger(){
+    //srew holes
     positions = [40,20];
     pinD = 6 ; hangerW = 20 ; hangerL = 50 ; hangerT = 5;
     //top curve
@@ -50,7 +51,7 @@ module pinHanger(){
     //long pole with screw holes
     difference(){
         union(){
-            translate([pinD/2,-hangerL,0]) cube([hangerT,hangerL,hangerW]);
+            translate([pinD/2,-hangerL,0]) cube([hangerT,hangerL,hangerW]+[.8,0,0]);
             //add reinforcements here
              for(pos = positions) {
                 translate([-8+6/2,-pos,10]) rotate([0,90,0])cylinder(h=8,d1=5,d2=20);
@@ -65,9 +66,9 @@ module pinHanger(){
 
 //VISUALS
 translate([0,0,0]){
-    ivarSegment();
+    *ivarSegment();
+    *translate([-20,9+25,9+64]) rotate([0,90,0]) color("silver") ivarPin();
     translate([-20,9+25,9+64])rotate([90,0,90]) pinHanger();
-    translate([-20,9+25,9+64]) rotate([0,90,0]) color("silver") ivarPin();
-    adapter();
+    *adapter();
 }
 *color("grey")ilt();
