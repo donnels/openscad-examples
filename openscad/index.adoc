@@ -154,6 +154,19 @@ include::./Ikea-Repair/cable-clip.scad[]
 ----
 
 
+==== drill-template.pin-hanger - 3D Object
+
+
+
+.image
+image::./openscad/Ikea-Repair/drill-template.pin-hanger.png[]
+
+.Openscad source
+----
+include::./Ikea-Repair/drill-template.pin-hanger.scad[]
+----
+
+
 ==== ikeabung - 3D Object
 
 This was a replacement foot for an IKEA shelf.
@@ -200,7 +213,7 @@ include::./Jetson/power-ring.scad[]
 ----
 
 
-=== Liebherr - Project
+=== Kitchen - Project
 
 
 
@@ -210,12 +223,30 @@ include::./Jetson/power-ring.scad[]
 
 
 .image
-image::./openscad/Liebherr/fridgeDoorInterimHandle.png[]
+image::./openscad/Kitchen/fridgeDoorInterimHandle.png[]
 
 .Openscad source
 ----
-include::./Liebherr/fridgeDoorInterimHandle.scad[]
+include::./Kitchen/fridgeDoorInterimHandle.scad[]
 ----
+
+
+==== spices - 3D Object
+
+
+
+.image
+image::./openscad/Kitchen/spices.png[]
+
+.Openscad source
+----
+include::./Kitchen/spices.scad[]
+----
+
+
+=== Liebherr - Project
+
+
 
 
 === Model-Plane - Project
@@ -251,6 +282,24 @@ image::./openscad/Network/test.png[]
 .Openscad source
 ----
 include::./Network/test.scad[]
+----
+
+
+=== Oscar - Project
+
+
+
+
+==== distanceHolder - 3D Object
+
+
+
+.image
+image::./openscad/Oscar/distanceHolder.png[]
+
+.Openscad source
+----
+include::./Oscar/distanceHolder.scad[]
 ----
 
 
@@ -830,6 +879,24 @@ image::./openscad/led-Casing/ledClip.png[]
 .Openscad source
 ----
 include::./led-Casing/ledClip.scad[]
+----
+
+
+=== magsafe - Project
+
+
+
+
+==== magsafeMagnetRing - 3D Object
+
+
+
+.image
+image::./openscad/magsafe/magsafeMagnetRing.png[]
+
+.Openscad source
+----
+include::./magsafe/magsafeMagnetRing.scad[]
 ----
 
 
