@@ -9,7 +9,9 @@ wres=50; // Resolution of the Spot
 
 latx=48.782345; lonx=9.180819;
 
-rotate(a=[0,0,270]) { import("geody_earthmap.stl", convexity=4); } 
+color("green") {
+    rotate(a=[0,0,270]) { import("geody_earthmap.stl", convexity=4); }
+  } 
 // download from https://www.geody.com/geody_earthmap.stl
 // sphere(r=wwrad, $fn=wres); // Test Planet
 
