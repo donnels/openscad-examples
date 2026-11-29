@@ -28,9 +28,7 @@ jobs:
 
       - name: Pull the containers required to build
         run: |
-          docker pull "$container_asciidoc" &
-          docker pull "$container_openscad" &
-          wait
+          docker pull "$container_asciidoc"
 
       - name: Build changed OpenSCAD models and affected projects
         shell: bash
@@ -110,6 +108,11 @@ jobs:
 
           if [[ -s /tmp/models-to-build ]]; then
             sort -zu /tmp/models-to-build -o /tmp/models-to-build
+          fi
+
+          # Pull the geometry tool only when at least one model needs building.
+          if [[ -s /tmp/models-to-build ]]; then
+            docker pull "$container_openscad"
           fi
 
           # Build each selected model only; paths are NUL-delimited so spaces
