@@ -55,7 +55,7 @@ jobs:
             echo "No usable base commit; treating this as an initial build."
             find openscad -type f -name '*.scad' -print0 |
               while IFS= read -r -d '' model; do
-                printf '%s\0' "$model"
+                printf '%s\0' "${model#openscad/}"
               done > /tmp/models-to-build
             : > /tmp/projects-to-build
             : > /tmp/models-to-delete
@@ -79,7 +79,7 @@ jobs:
               fi
 
               if [[ "$path" == *.scad ]]; then
-                printf '%s\0' "$path" >> /tmp/models-to-build
+                printf '%s\0' "$relative" >> /tmp/models-to-build
               elif [[ "$project" != "." ]]; then
                 # A non-SCAD source/asset change affects its containing
                 # project, so rebuild every model in that project.
