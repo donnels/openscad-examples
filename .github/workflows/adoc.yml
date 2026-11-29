@@ -115,7 +115,7 @@ jobs:
           # Build each selected model only; paths are NUL-delimited so spaces
           # in project and model names are safe.
           while IFS= read -r -d '' model; do
-            relative="${model#openscad/}"
+            relative="$model"
             model_dir="$(dirname "$relative")"
             model_file="$(basename "$relative")"
             model_name="${model_file%.scad}"
