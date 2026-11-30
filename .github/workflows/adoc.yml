@@ -22,7 +22,7 @@ jobs:
       container_openscad: ghcr.io/donnels/openscad:main
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
