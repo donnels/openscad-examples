@@ -143,14 +143,14 @@ jobs:
             model_name="${model_file%.scad}"
 
             echo "Building $relative"
-            docker run --rm \\
-              --volume "$PWD/$model_dir:/data" \\
+            docker run --rm \
+              --volume "$PWD/$model_dir:/data" \
               "$container_openscad" \\
-              openscad --imgsize 1280,720 --colorscheme Tomorrow \\
+              openscad --imgsize 1280,720 --colorscheme Tomorrow \
               -o "/data/$model_name.png" "/data/$model_file"
 
-            docker run --rm \\
-              --volume "$PWD/$model_dir:/data" \\
+            docker run --rm \
+              --volume "$PWD/$model_dir:/data" \
               "$container_openscad" \\
               openscad -o "/data/$model_name.stl" "/data/$model_file"
           done < /tmp/models-to-build
@@ -162,6 +162,22 @@ jobs:
           # The generated AsciiDoc index is cheap and must reflect additions
           # and deletions even when no model needed recompilation.
           . ./indexer.sh
+
+      - name: Validate generated OpenSCAD references
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          # Check every generated SCAD include and preview image before
+          # Asciidoctor runs, so stale index entries cannot ship.
+          while IFS= read -r directive; do
+            reference="${directive#*::}"
+            reference="${reference%%\[*}"
+            if [[ ! -f "$reference" ]]; then
+              echo "::error::Missing generated OpenSCAD reference: $reference"
+              exit 1
+            fi
+          done < <(grep -E '^(include|image)::' openscad/index.adoc || true)
 
       - name: Make the PDFs and HTMLs
         run: |
