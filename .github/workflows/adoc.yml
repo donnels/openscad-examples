@@ -168,13 +168,20 @@ jobs:
         run: |
           set -euo pipefail
 
-          # Check every generated SCAD include and preview image before
-          # Asciidoctor runs, so stale index entries cannot ship.
+          # SCAD includes are relative to openscad/index.adoc, while image
+          # targets are relative to the root README that includes the index.
           while IFS= read -r directive; do
             reference="${directive#*::}"
             reference="${reference%%\[*}"
-            if [[ ! -f "$reference" ]]; then
-              echo "::error::Missing generated OpenSCAD reference: $reference"
+
+            if [[ "$directive" == include::* ]]; then
+              target="openscad/$reference"
+            else
+              target="$reference"
+            fi
+
+            if [[ ! -f "$target" ]]; then
+              echo "::error::Missing generated OpenSCAD reference: $target"
               exit 1
             fi
           done < <(grep -E '^(include|image)::' openscad/index.adoc || true)

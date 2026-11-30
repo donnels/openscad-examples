@@ -52,7 +52,7 @@ $description
 
 .Openscad source
 ----
-include::./openscad/${directory}/${file}[]
+include::./${directory}/${file}[]
 ----
 
 _EOF_
@@ -68,7 +68,7 @@ image::./openscad/${directory}/${short}.png[]
 
 .Openscad source
 ----
-include::./openscad/${directory}/${file}[]
+include::./${directory}/${file}[]
 ----
 
 _EOF_
