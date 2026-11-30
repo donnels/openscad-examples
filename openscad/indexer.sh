@@ -54,7 +54,7 @@ image::./openscad/${directory}/${short}.png[]
 
 .Openscad source
 ----
-include::./${directory}/${file}[]
+include::./openscad/${directory}/${file}[]
 ----
 
 _EOF_
