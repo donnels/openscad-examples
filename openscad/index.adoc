@@ -66,122 +66,6 @@ include::./openscad/Amplifier/vacuumRadioCase.scad[]
 ----
 
 
-=== Axle - Project
-
-
-
-
-==== Axle - 3D Object
-
-required a screw and didn't have one.
-
-.image
-image::./openscad/Axle/Axle.png[]
-
-.Openscad source
-----
-include::./openscad/Axle/Axle.scad[]
-----
-
-
-=== Device-holder - Project
-
-
-
-
-==== mount - 3D Object
-
-
-
-.image
-image::./openscad/Device-holder/mount.png[]
-
-.Openscad source
-----
-include::./openscad/Device-holder/mount.scad[]
-----
-
-
-=== Howth-cieling-spots - Project
-
-
-The spots for the ceiling in Howth needed replacing and the replacement spots had a few millimeters too little radius so that they didn't cover the hole properly in all places.
-The lamp ring was a quick fix that turned out quite well and looks good.
-
-
-==== lampRing - 3D Object
-
-
-This object is not very complex and it's really just a few cylinders laid on top of one another with a few holes cut out for the lamp.
-
-.image
-image::./openscad/Howth-cieling-spots/lampRing.png[]
-
-.Openscad source
-----
-include::./openscad/Howth-cieling-spots/lampRing.scad[]
-----
-
-
-=== Ikea-Repair - Project
-
-
-
-
-==== IkeaParts - 3D Object
-
-
-
-.image
-image::./openscad/Ikea-Repair/IkeaParts.png[]
-
-.Openscad source
-----
-include::./openscad/Ikea-Repair/IkeaParts.scad[]
-----
-
-
-==== cable-clip - 3D Object
-
-
-
-.image
-image::./openscad/Ikea-Repair/cable-clip.png[]
-
-.Openscad source
-----
-include::./openscad/Ikea-Repair/cable-clip.scad[]
-----
-
-
-==== drill-template.pin-hanger - 3D Object
-
-
-
-.image
-image::./openscad/Ikea-Repair/drill-template.pin-hanger.png[]
-
-.Openscad source
-----
-include::./openscad/Ikea-Repair/drill-template.pin-hanger.scad[]
-----
-
-
-==== ikeabung - 3D Object
-
-This was a replacement foot for an IKEA shelf.
-
-The actual foot was screwed in with a bolt on the underside.
-
-.image
-image::./openscad/Ikea-Repair/ikeabung.png[]
-
-.Openscad source
-----
-include::./openscad/Ikea-Repair/ikeabung.scad[]
-----
-
-
 === Jetson - Project
 
 
@@ -213,58 +97,118 @@ include::./openscad/Jetson/power-ring.scad[]
 ----
 
 
-=== Kitchen - Project
+=== Models-and-toys - Project
 
 
 
 
-==== fridgeDoorInterimHandle - 3D Object
+==== Axle - 3D Object
+
+required a screw and didn't have one.
+
+.image
+image::./openscad/Models-and-toys/Axle.png[]
+
+.Openscad source
+----
+include::./openscad/Models-and-toys/Axle.scad[]
+----
+
+
+==== bierbank - 3D Object
 
 
 
 .image
-image::./openscad/Kitchen/fridgeDoorInterimHandle.png[]
+image::./openscad/Models-and-toys/bierbank.png[]
 
 .Openscad source
 ----
-include::./openscad/Kitchen/fridgeDoorInterimHandle.scad[]
+include::./openscad/Models-and-toys/bierbank.scad[]
 ----
 
 
-==== microwave-foot - 3D Object
+==== blade - 3D Object
 
 
 
 .image
-image::./openscad/Kitchen/microwave-foot.png[]
+image::./openscad/Models-and-toys/blade.png[]
 
 .Openscad source
 ----
-include::./openscad/Kitchen/microwave-foot.scad[]
+include::./openscad/Models-and-toys/blade.scad[]
 ----
 
 
-==== spices - 3D Object
+==== crossguard - 3D Object
+
+This is for a plastic play "Katana" sword to make it more like a "One Piece" "Gryphon" sword.
+The tiff files are the original sword cross guard from both sides so as to extrude the mounting holes for the handle and the sword.
+The idea is to go from scanner to tiff.
+Then from tiff to SVG.
+Then from SVG to STL.
+Then in openscad to subtract te shapes from the crossguard and to send it off to Cura and then to octoprint.
+
+.image
+image::./openscad/Models-and-toys/crossguard.png[]
+
+.Openscad source
+----
+include::./openscad/Models-and-toys/crossguard.scad[]
+----
+
+
+==== hilt - 3D Object
 
 
 
 .image
-image::./openscad/Kitchen/spices.png[]
+image::./openscad/Models-and-toys/hilt.png[]
 
 .Openscad source
 ----
-include::./openscad/Kitchen/spices.scad[]
+include::./openscad/Models-and-toys/hilt.scad[]
 ----
 
 
-=== Liebherr - Project
+==== koord-rund - 3D Object
 
 
 
+.image
+image::./openscad/Models-and-toys/koord-rund.png[]
 
-=== Model-Plane - Project
+.Openscad source
+----
+include::./openscad/Models-and-toys/koord-rund.scad[]
+----
 
 
+==== koordinaten - 3D Object
+
+
+
+.image
+image::./openscad/Models-and-toys/koordinaten.png[]
+
+.Openscad source
+----
+include::./openscad/Models-and-toys/koordinaten.scad[]
+----
+
+
+==== mini-link-sword-stand - 3D Object
+
+
+
+.image
+image::./openscad/Models-and-toys/mini-link-sword-stand.png[]
+
+.Openscad source
+----
+include::./openscad/Models-and-toys/mini-link-sword-stand.scad[]
+----
 
 
 ==== mountingplateaircraftmotor - 3D Object
@@ -272,11 +216,37 @@ include::./openscad/Kitchen/spices.scad[]
 
 
 .image
-image::./openscad/Model-Plane/mountingplateaircraftmotor.png[]
+image::./openscad/Models-and-toys/mountingplateaircraftmotor.png[]
 
 .Openscad source
 ----
-include::./openscad/Model-Plane/mountingplateaircraftmotor.scad[]
+include::./openscad/Models-and-toys/mountingplateaircraftmotor.scad[]
+----
+
+
+==== photometer - 3D Object
+
+
+
+.image
+image::./openscad/Models-and-toys/photometer.png[]
+
+.Openscad source
+----
+include::./openscad/Models-and-toys/photometer.scad[]
+----
+
+
+==== steeringaxle - 3D Object
+
+
+
+.image
+image::./openscad/Models-and-toys/steeringaxle.png[]
+
+.Openscad source
+----
+include::./openscad/Models-and-toys/steeringaxle.scad[]
 ----
 
 
@@ -295,24 +265,6 @@ image::./openscad/Network/test.png[]
 .Openscad source
 ----
 include::./openscad/Network/test.scad[]
-----
-
-
-=== Oscar - Project
-
-
-
-
-==== distanceHolder - 3D Object
-
-
-
-.image
-image::./openscad/Oscar/distanceHolder.png[]
-
-.Openscad source
-----
-include::./openscad/Oscar/distanceHolder.scad[]
 ----
 
 
@@ -518,50 +470,6 @@ include::./openscad/Vacuum-rig-adapter/Hose_Adaptor.scad[]
 ----
 
 
-=== balcony-storage - Project
-
-
-
-
-==== Solar-equip-cover - 3D Object
-
-
-
-.image
-image::./openscad/balcony-storage/Solar-equip-cover.png[]
-
-.Openscad source
-----
-include::./openscad/balcony-storage/Solar-equip-cover.scad[]
-----
-
-
-==== andersonMount - 3D Object
-
-
-
-.image
-image::./openscad/balcony-storage/andersonMount.png[]
-
-.Openscad source
-----
-include::./openscad/balcony-storage/andersonMount.scad[]
-----
-
-
-==== microshed - 3D Object
-
-
-
-.image
-image::./openscad/balcony-storage/microshed.png[]
-
-.Openscad source
-----
-include::./openscad/balcony-storage/microshed.scad[]
-----
-
-
 === bcn3d - Project
 
 
@@ -580,68 +488,6 @@ include::./openscad/bcn3d/bcn3d-cam-mount.scad[]
 ----
 
 
-=== bins - Project
-
-
-
-
-==== draft-holder - 3D Object
-
-
-
-.image
-image::./openscad/bins/draft-holder.png[]
-
-.Openscad source
-----
-include::./openscad/bins/draft-holder.scad[]
-----
-
-
-==== hingeAugment - 3D Object
-
-
-
-.image
-image::./openscad/bins/hingeAugment.png[]
-
-.Openscad source
-----
-include::./openscad/bins/hingeAugment.scad[]
-----
-
-
-==== strutinsert - 3D Object
-
-
-
-.image
-image::./openscad/bins/strutinsert.png[]
-
-.Openscad source
-----
-include::./openscad/bins/strutinsert.scad[]
-----
-
-
-=== cmount - Project
-
-
-
-
-==== 2cmount - 3D Object
-
-
-
-.image
-image::./openscad/cmount/2cmount.png[]
-
-.Openscad source
-----
-include::./openscad/cmount/2cmount.scad[]
-----
-
-
 === cookie-press - Project
 
 
@@ -657,37 +503,6 @@ image::./openscad/cookie-press/star.png[]
 .Openscad source
 ----
 include::./openscad/cookie-press/star.scad[]
-----
-
-
-=== coords - Project
-
-
-
-
-==== koord-rund - 3D Object
-
-
-
-.image
-image::./openscad/coords/koord-rund.png[]
-
-.Openscad source
-----
-include::./openscad/coords/koord-rund.scad[]
-----
-
-
-==== koordinaten - 3D Object
-
-
-
-.image
-image::./openscad/coords/koordinaten.png[]
-
-.Openscad source
-----
-include::./openscad/coords/koordinaten.scad[]
 ----
 
 
@@ -789,7 +604,66 @@ include::./openscad/geo-test/geoTest.scad[]
 ----
 
 
-=== kitchen-door - Project
+=== house-Ikea-Repair - Project
+
+
+
+
+==== IkeaParts - 3D Object
+
+
+
+.image
+image::./openscad/house-Ikea-Repair/IkeaParts.png[]
+
+.Openscad source
+----
+include::./openscad/house-Ikea-Repair/IkeaParts.scad[]
+----
+
+
+==== cable-clip - 3D Object
+
+
+
+.image
+image::./openscad/house-Ikea-Repair/cable-clip.png[]
+
+.Openscad source
+----
+include::./openscad/house-Ikea-Repair/cable-clip.scad[]
+----
+
+
+==== drill-template.pin-hanger - 3D Object
+
+
+
+.image
+image::./openscad/house-Ikea-Repair/drill-template.pin-hanger.png[]
+
+.Openscad source
+----
+include::./openscad/house-Ikea-Repair/drill-template.pin-hanger.scad[]
+----
+
+
+==== ikeabung - 3D Object
+
+This was a replacement foot for an IKEA shelf.
+
+The actual foot was screwed in with a bolt on the underside.
+
+.image
+image::./openscad/house-Ikea-Repair/ikeabung.png[]
+
+.Openscad source
+----
+include::./openscad/house-Ikea-Repair/ikeabung.scad[]
+----
+
+
+=== house-Kitchen - Project
 
 
 
@@ -799,11 +673,63 @@ include::./openscad/geo-test/geoTest.scad[]
 
 
 .image
-image::./openscad/kitchen-door/KitchenDoorHoleStopper.png[]
+image::./openscad/house-Kitchen/KitchenDoorHoleStopper.png[]
 
 .Openscad source
 ----
-include::./openscad/kitchen-door/KitchenDoorHoleStopper.scad[]
+include::./openscad/house-Kitchen/KitchenDoorHoleStopper.scad[]
+----
+
+
+==== draft-holder - 3D Object
+
+
+
+.image
+image::./openscad/house-Kitchen/draft-holder.png[]
+
+.Openscad source
+----
+include::./openscad/house-Kitchen/draft-holder.scad[]
+----
+
+
+==== fridgeDoorInterimHandle - 3D Object
+
+
+
+.image
+image::./openscad/house-Kitchen/fridgeDoorInterimHandle.png[]
+
+.Openscad source
+----
+include::./openscad/house-Kitchen/fridgeDoorInterimHandle.scad[]
+----
+
+
+==== hingeAugment - 3D Object
+
+
+
+.image
+image::./openscad/house-Kitchen/hingeAugment.png[]
+
+.Openscad source
+----
+include::./openscad/house-Kitchen/hingeAugment.scad[]
+----
+
+
+==== microwave-foot - 3D Object
+
+
+
+.image
+image::./openscad/house-Kitchen/microwave-foot.png[]
+
+.Openscad source
+----
+include::./openscad/house-Kitchen/microwave-foot.scad[]
 ----
 
 
@@ -812,11 +738,11 @@ include::./openscad/kitchen-door/KitchenDoorHoleStopper.scad[]
 
 
 .image
-image::./openscad/kitchen-door/plug.png[]
+image::./openscad/house-Kitchen/plug.png[]
 
 .Openscad source
 ----
-include::./openscad/kitchen-door/plug.scad[]
+include::./openscad/house-Kitchen/plug.scad[]
 ----
 
 
@@ -825,11 +751,24 @@ include::./openscad/kitchen-door/plug.scad[]
 
 
 .image
-image::./openscad/kitchen-door/skirtingpatch.png[]
+image::./openscad/house-Kitchen/skirtingpatch.png[]
 
 .Openscad source
 ----
-include::./openscad/kitchen-door/skirtingpatch.scad[]
+include::./openscad/house-Kitchen/skirtingpatch.scad[]
+----
+
+
+==== spices - 3D Object
+
+
+
+.image
+image::./openscad/house-Kitchen/spices.png[]
+
+.Openscad source
+----
+include::./openscad/house-Kitchen/spices.scad[]
 ----
 
 
@@ -838,11 +777,107 @@ include::./openscad/kitchen-door/skirtingpatch.scad[]
 
 
 .image
-image::./openscad/kitchen-door/strikeplate.png[]
+image::./openscad/house-Kitchen/strikeplate.png[]
 
 .Openscad source
 ----
-include::./openscad/kitchen-door/strikeplate.scad[]
+include::./openscad/house-Kitchen/strikeplate.scad[]
+----
+
+
+==== strutinsert - 3D Object
+
+
+
+.image
+image::./openscad/house-Kitchen/strutinsert.png[]
+
+.Openscad source
+----
+include::./openscad/house-Kitchen/strutinsert.scad[]
+----
+
+
+=== house-balcony - Project
+
+
+
+
+==== andersonMount - 3D Object
+
+
+
+.image
+image::./openscad/house-balcony/andersonMount.png[]
+
+.Openscad source
+----
+include::./openscad/house-balcony/andersonMount.scad[]
+----
+
+
+==== balcony - 3D Object
+
+
+
+.image
+image::./openscad/house-balcony/balcony.png[]
+
+.Openscad source
+----
+include::./openscad/house-balcony/balcony.scad[]
+----
+
+
+==== microshed - 3D Object
+
+
+
+.image
+image::./openscad/house-balcony/microshed.png[]
+
+.Openscad source
+----
+include::./openscad/house-balcony/microshed.scad[]
+----
+
+
+=== house-cieling-spots - Project
+
+
+The spots for the ceiling in Howth needed replacing and the replacement spots had a few millimeters too little radius so that they didn't cover the hole properly in all places.
+The lamp ring was a quick fix that turned out quite well and looks good.
+
+
+==== lampRing - 3D Object
+
+
+This object is not very complex and it's really just a few cylinders laid on top of one another with a few holes cut out for the lamp.
+
+.image
+image::./openscad/house-cieling-spots/lampRing.png[]
+
+.Openscad source
+----
+include::./openscad/house-cieling-spots/lampRing.scad[]
+----
+
+
+=== house-powercover - Project
+
+
+
+
+==== corner-powercover - 3D Object
+
+
+
+.image
+image::./openscad/house-powercover/corner-powercover.png[]
+
+.Openscad source
+----
+include::./openscad/house-powercover/corner-powercover.scad[]
 ----
 
 
@@ -972,50 +1007,6 @@ image::./openscad/midleton/test.png[]
 .Openscad source
 ----
 include::./openscad/midleton/test.scad[]
-----
-
-
-=== modelTruckRepair - Project
-
-
-
-
-==== bierbank - 3D Object
-
-
-
-.image
-image::./openscad/modelTruckRepair/bierbank.png[]
-
-.Openscad source
-----
-include::./openscad/modelTruckRepair/bierbank.scad[]
-----
-
-
-==== photometer - 3D Object
-
-
-
-.image
-image::./openscad/modelTruckRepair/photometer.png[]
-
-.Openscad source
-----
-include::./openscad/modelTruckRepair/photometer.scad[]
-----
-
-
-==== steeringaxle - 3D Object
-
-
-
-.image
-image::./openscad/modelTruckRepair/steeringaxle.png[]
-
-.Openscad source
-----
-include::./openscad/modelTruckRepair/steeringaxle.scad[]
 ----
 
 
@@ -1240,24 +1231,6 @@ image::./openscad/piZero/upsmountpluscam.png[]
 .Openscad source
 ----
 include::./openscad/piZero/upsmountpluscam.scad[]
-----
-
-
-=== powercover - Project
-
-
-
-
-==== corner-powercover - 3D Object
-
-
-
-.image
-image::./openscad/powercover/corner-powercover.png[]
-
-.Openscad source
-----
-include::./openscad/powercover/corner-powercover.scad[]
 ----
 
 
@@ -1533,55 +1506,6 @@ include::./openscad/shutterholders/shutterholder.scad[]
 ----
 
 
-=== solar - Project
-
-
-
-
-==== balcony - 3D Object
-
-
-
-.image
-image::./openscad/solar/balcony.png[]
-
-.Openscad source
-----
-include::./openscad/solar/balcony.scad[]
-----
-
-
-==== smallpv - 3D Object
-
-
-
-.image
-image::./openscad/solar/smallpv.png[]
-
-.Openscad source
-----
-include::./openscad/solar/smallpv.scad[]
-----
-
-
-=== spaceMushroomMod - Project
-
-
-
-
-==== mushroomMod - 3D Object
-
-
-
-.image
-image::./openscad/spaceMushroomMod/mushroomMod.png[]
-
-.Openscad source
-----
-include::./openscad/spaceMushroomMod/mushroomMod.scad[]
-----
-
-
 === spool-holder - Project
 
 
@@ -1623,68 +1547,6 @@ image::./openscad/spool-holder/spool.png[]
 .Openscad source
 ----
 include::./openscad/spool-holder/spool.scad[]
-----
-
-
-=== sword - Project
-
-
-
-
-==== blade - 3D Object
-
-
-
-.image
-image::./openscad/sword/blade.png[]
-
-.Openscad source
-----
-include::./openscad/sword/blade.scad[]
-----
-
-
-==== crossguard - 3D Object
-
-This is for a plastic play "Katana" sword to make it more like a "One Piece" "Gryphon" sword.
-The tiff files are the original sword cross guard from both sides so as to extrude the mounting holes for the handle and the sword.
-The idea is to go from scanner to tiff.
-Then from tiff to SVG.
-Then from SVG to STL.
-Then in openscad to subtract te shapes from the crossguard and to send it off to Cura and then to octoprint.
-
-.image
-image::./openscad/sword/crossguard.png[]
-
-.Openscad source
-----
-include::./openscad/sword/crossguard.scad[]
-----
-
-
-==== hilt - 3D Object
-
-
-
-.image
-image::./openscad/sword/hilt.png[]
-
-.Openscad source
-----
-include::./openscad/sword/hilt.scad[]
-----
-
-
-==== mini-link-sword-stand - 3D Object
-
-
-
-.image
-image::./openscad/sword/mini-link-sword-stand.png[]
-
-.Openscad source
-----
-include::./openscad/sword/mini-link-sword-stand.scad[]
 ----
 
 
