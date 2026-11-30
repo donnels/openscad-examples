@@ -110,7 +110,8 @@ module inner_vsr_cube(){ //the manual inner cube
         translate ([40,20,00]) x_block();
     }
 }
-//paint the outer framed cube 8x8x8
-vsr_cube();
 //paint the inner cube either as wire or solid or points
-*inner_vsr_cube();
+inner_vsr_cube();
+//paint the outer framed cube 8x8x8
+color([0,0,0],.25) vsr_cube();
+
