@@ -12,7 +12,7 @@ do
     if [[ -f "$dirDescription" ]]; then
         dirDescriptionText="$(cat $dirDescription)"
     else
-        unset dirDescriptionText
+        dirDescriptionText=""
     fi
     cat >>../index.adoc <<_EOF_
 
@@ -30,7 +30,7 @@ _EOF_
         if [[ -f "$description" ]]; then
             descriptionText="$(cat $description)"
         else
-            unset descriptionText
+            descriptionText=""
         fi
 
         cat >>../index.adoc <<_EOF_
