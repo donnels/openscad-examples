@@ -184,9 +184,9 @@ jobs:
           # Treat Asciidoctor warnings (including unresolved includes) as build failures.
           # This prevents publishing PDFs/HTML with missing source or assets.
           docker run --rm -v "$PWD":/documents/ "$container_asciidoc" \
-            asciidoctor-pdf -W --failure-level WARN -D /documents/docs *.asciidoc
+            asciidoctor-pdf --failure-level WARN -D /documents/docs *.asciidoc
           docker run --rm -v "$PWD":/documents/ "$container_asciidoc" \
-            asciidoctor -W --failure-level WARN -D /documents/docs *.asciidoc
+            asciidoctor --failure-level WARN -D /documents/docs *.asciidoc
 
       - name: Check for modified files
         id: git-check
