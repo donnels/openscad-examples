@@ -43,9 +43,23 @@ _EOF_
             description="$(cat "${short}.txt")"
         fi
 
-        cat >>../index.adoc <<_EOF_
+        if [[ "$short" == Library-* ]]; then
+            cat >>../index.adoc <<_EOF_
 
-==== ${short} - 3D Object
+==== ${short#Library-} - Library
+
+$description
+
+.Openscad source
+----
+include::./openscad/${directory}/${file}[]
+----
+
+_EOF_
+        else
+            cat >>../index.adoc <<_EOF_
+
+==== $short - 3D Object
 
 $description
 
@@ -58,6 +72,7 @@ include::./openscad/${directory}/${file}[]
 ----
 
 _EOF_
+        fi
     done
 
     cd ..
