@@ -145,13 +145,13 @@ jobs:
             echo "Building $relative"
             docker run --rm \
               --volume "$PWD/$model_dir:/data" \
-              "$container_openscad" \\
+              "$container_openscad" \
               openscad --imgsize 1280,720 --colorscheme Tomorrow \
               -o "/data/$model_name.png" "/data/$model_file"
 
             docker run --rm \
               --volume "$PWD/$model_dir:/data" \
-              "$container_openscad" \\
+              "$container_openscad" \
               openscad -o "/data/$model_name.stl" "/data/$model_file"
           done < /tmp/models-to-build
 
