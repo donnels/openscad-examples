@@ -8,7 +8,8 @@ ledStripW = 9.6 ;
 holderWallT = 2 ;
 HolderSize = 10 ;
 wiggle = .02;
-include <AluminumExtrusionProfile.scad>
+library = true;
+include <Library-AluminumExtrusionProfile.scad>
 
 
 
