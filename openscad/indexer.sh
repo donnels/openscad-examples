@@ -1,43 +1,53 @@
 #!/usr/bin/env bash
-#Create an index of the scad files and pngs
+# Create an AsciiDoc index of the OpenSCAD projects, models, and previews.
+# This script is sourced by the GitHub Actions build, so do not change the
+# caller's working directory when it finishes.
 
-rm -f index.adoc 2>/dev/null
+set -euo pipefail
 
-#the loop to create the index
-for directory in */
-do
-    cd $directory
-    directory="$(echo "$directory" | cut -d "/" -f1)"
-    dirDescription="description.txt"       
-    if [[ -f "$dirDescription" ]]; then
-        dirDescriptionText="$(cat $dirDescription)"
-    else
-        dirDescriptionText=""
+rm -f index.adoc
+
+# A project directory may contain documentation/assets but no SCAD models.
+# nullglob makes an empty directory glob expand to zero entries rather than
+# the literal pattern.
+shopt -s nullglob
+
+for project_dir in */; do
+    [[ -d "$project_dir" ]] || continue
+
+    cd "$project_dir"
+    directory="${project_dir%/}"
+
+    dir_description=""
+    if [[ -f description.txt ]]; then
+        dir_description="$(cat description.txt)"
     fi
+
     cat >>../index.adoc <<_EOF_
 
 === $directory - Project
 
-$dirDescriptionText
+$dir_description
 
 _EOF_
 
-    ls *.scad |while read file
-    do 
-        short=$(basename -s .scad $file)
-        echo "long: $file short: $short"
-        description="${short}.txt"
-        if [[ -f "$description" ]]; then
-            descriptionText="$(cat $description)"
-        else
-            descriptionText=""
+    # Iterate directly over the glob: unlike "ls *.scad | while read", this
+    # handles spaces in filenames and does not fail when a project has no
+    # matching SCAD files.
+    for file in *.scad; do
+        [[ -f "$file" ]] || continue
+        short="${file%.scad}"
+
+        description=""
+        if [[ -f "${short}.txt" ]]; then
+            description="$(cat "${short}.txt")"
         fi
 
         cat >>../index.adoc <<_EOF_
 
 ==== ${short} - 3D Object
 
-$descriptionText
+$description
 
 .image
 image::./openscad/${directory}/${short}.png[]
@@ -48,7 +58,7 @@ include::./${directory}/${file}[]
 ----
 
 _EOF_
-
     done
-    cd -
+
+    cd ..
 done
