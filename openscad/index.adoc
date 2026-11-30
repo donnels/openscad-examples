@@ -14,7 +14,7 @@ image::./openscad/Amplifier/VacuumPCBbase.png[]
 
 .Openscad source
 ----
-include::./openscad/Amplifier/VacuumPCBbase.scad[]
+include::./Amplifier/VacuumPCBbase.scad[]
 ----
 
 
@@ -30,7 +30,7 @@ image::./openscad/Amplifier/VacuumPreAmplifierBase.png[]
 
 .Openscad source
 ----
-include::./openscad/Amplifier/VacuumPreAmplifierBase.scad[]
+include::./Amplifier/VacuumPreAmplifierBase.scad[]
 ----
 
 
@@ -48,7 +48,7 @@ image::./openscad/Amplifier/berlinbutton.png[]
 
 .Openscad source
 ----
-include::./openscad/Amplifier/berlinbutton.scad[]
+include::./Amplifier/berlinbutton.scad[]
 ----
 
 
@@ -62,7 +62,7 @@ image::./openscad/Amplifier/vacuumRadioCase.png[]
 
 .Openscad source
 ----
-include::./openscad/Amplifier/vacuumRadioCase.scad[]
+include::./Amplifier/vacuumRadioCase.scad[]
 ----
 
 
@@ -80,7 +80,7 @@ image::./openscad/Jetson/geekworm.png[]
 
 .Openscad source
 ----
-include::./openscad/Jetson/geekworm.scad[]
+include::./Jetson/geekworm.scad[]
 ----
 
 
@@ -93,7 +93,7 @@ image::./openscad/Jetson/power-ring.png[]
 
 .Openscad source
 ----
-include::./openscad/Jetson/power-ring.scad[]
+include::./Jetson/power-ring.scad[]
 ----
 
 
@@ -111,7 +111,7 @@ image::./openscad/Models-and-toys/Axle.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/Axle.scad[]
+include::./Models-and-toys/Axle.scad[]
 ----
 
 
@@ -124,7 +124,7 @@ image::./openscad/Models-and-toys/bierbank.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/bierbank.scad[]
+include::./Models-and-toys/bierbank.scad[]
 ----
 
 
@@ -137,7 +137,7 @@ image::./openscad/Models-and-toys/blade.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/blade.scad[]
+include::./Models-and-toys/blade.scad[]
 ----
 
 
@@ -155,7 +155,7 @@ image::./openscad/Models-and-toys/crossguard.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/crossguard.scad[]
+include::./Models-and-toys/crossguard.scad[]
 ----
 
 
@@ -168,7 +168,7 @@ image::./openscad/Models-and-toys/hilt.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/hilt.scad[]
+include::./Models-and-toys/hilt.scad[]
 ----
 
 
@@ -181,7 +181,7 @@ image::./openscad/Models-and-toys/koord-rund.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/koord-rund.scad[]
+include::./Models-and-toys/koord-rund.scad[]
 ----
 
 
@@ -194,7 +194,7 @@ image::./openscad/Models-and-toys/koordinaten.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/koordinaten.scad[]
+include::./Models-and-toys/koordinaten.scad[]
 ----
 
 
@@ -207,7 +207,7 @@ image::./openscad/Models-and-toys/mini-link-sword-stand.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/mini-link-sword-stand.scad[]
+include::./Models-and-toys/mini-link-sword-stand.scad[]
 ----
 
 
@@ -220,7 +220,7 @@ image::./openscad/Models-and-toys/mountingplateaircraftmotor.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/mountingplateaircraftmotor.scad[]
+include::./Models-and-toys/mountingplateaircraftmotor.scad[]
 ----
 
 
@@ -233,7 +233,7 @@ image::./openscad/Models-and-toys/photometer.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/photometer.scad[]
+include::./Models-and-toys/photometer.scad[]
 ----
 
 
@@ -246,7 +246,7 @@ image::./openscad/Models-and-toys/steeringaxle.png[]
 
 .Openscad source
 ----
-include::./openscad/Models-and-toys/steeringaxle.scad[]
+include::./Models-and-toys/steeringaxle.scad[]
 ----
 
 
@@ -264,7 +264,7 @@ image::./openscad/Network/test.png[]
 
 .Openscad source
 ----
-include::./openscad/Network/test.scad[]
+include::./Network/test.scad[]
 ----
 
 
@@ -282,7 +282,7 @@ image::./openscad/RollHolder/rollholder.png[]
 
 .Openscad source
 ----
-include::./openscad/RollHolder/rollholder.scad[]
+include::./RollHolder/rollholder.scad[]
 ----
 
 
@@ -295,7 +295,7 @@ image::./openscad/RollHolder/stopfen.png[]
 
 .Openscad source
 ----
-include::./openscad/RollHolder/stopfen.scad[]
+include::./RollHolder/stopfen.scad[]
 ----
 
 
@@ -313,7 +313,7 @@ image::./openscad/SWD/swd-cube.png[]
 
 .Openscad source
 ----
-include::./openscad/SWD/swd-cube.scad[]
+include::./SWD/swd-cube.scad[]
 ----
 
 
@@ -331,7 +331,7 @@ image::./openscad/Test/Test.png[]
 
 .Openscad source
 ----
-include::./openscad/Test/Test.scad[]
+include::./Test/Test.scad[]
 ----
 
 
@@ -344,7 +344,7 @@ image::./openscad/Test/Thinkpad_logo.png[]
 
 .Openscad source
 ----
-include::./openscad/Test/Thinkpad_logo.scad[]
+include::./Test/Thinkpad_logo.scad[]
 ----
 
 
@@ -357,7 +357,7 @@ image::./openscad/Test/vectorbox-test.png[]
 
 .Openscad source
 ----
-include::./openscad/Test/vectorbox-test.scad[]
+include::./Test/vectorbox-test.scad[]
 ----
 
 
@@ -375,7 +375,7 @@ image::./openscad/ThingsByOthers/SQ11-15.png[]
 
 .Openscad source
 ----
-include::./openscad/ThingsByOthers/SQ11-15.scad[]
+include::./ThingsByOthers/SQ11-15.scad[]
 ----
 
 
@@ -388,7 +388,7 @@ image::./openscad/ThingsByOthers/Terrain.png[]
 
 .Openscad source
 ----
-include::./openscad/ThingsByOthers/Terrain.scad[]
+include::./ThingsByOthers/Terrain.scad[]
 ----
 
 
@@ -401,7 +401,7 @@ image::./openscad/ThingsByOthers/Topology.png[]
 
 .Openscad source
 ----
-include::./openscad/ThingsByOthers/Topology.scad[]
+include::./ThingsByOthers/Topology.scad[]
 ----
 
 
@@ -414,7 +414,7 @@ image::./openscad/ThingsByOthers/notmine1.png[]
 
 .Openscad source
 ----
-include::./openscad/ThingsByOthers/notmine1.scad[]
+include::./ThingsByOthers/notmine1.scad[]
 ----
 
 
@@ -427,7 +427,7 @@ image::./openscad/ThingsByOthers/velcro.png[]
 
 .Openscad source
 ----
-include::./openscad/ThingsByOthers/velcro.scad[]
+include::./ThingsByOthers/velcro.scad[]
 ----
 
 
@@ -445,7 +445,7 @@ image::./openscad/VSAGCRD-Logo/vsagcrd.png[]
 
 .Openscad source
 ----
-include::./openscad/VSAGCRD-Logo/vsagcrd.scad[]
+include::./VSAGCRD-Logo/vsagcrd.scad[]
 ----
 
 
@@ -466,7 +466,7 @@ image::./openscad/Vacuum-rig-adapter/Hose_Adaptor.png[]
 
 .Openscad source
 ----
-include::./openscad/Vacuum-rig-adapter/Hose_Adaptor.scad[]
+include::./Vacuum-rig-adapter/Hose_Adaptor.scad[]
 ----
 
 
@@ -484,7 +484,7 @@ image::./openscad/bcn3d/bcn3d-cam-mount.png[]
 
 .Openscad source
 ----
-include::./openscad/bcn3d/bcn3d-cam-mount.scad[]
+include::./bcn3d/bcn3d-cam-mount.scad[]
 ----
 
 
@@ -502,7 +502,7 @@ image::./openscad/cookie-press/star.png[]
 
 .Openscad source
 ----
-include::./openscad/cookie-press/star.scad[]
+include::./cookie-press/star.scad[]
 ----
 
 
@@ -532,7 +532,7 @@ image::./openscad/desk/fastener.png[]
 
 .Openscad source
 ----
-include::./openscad/desk/fastener.scad[]
+include::./desk/fastener.scad[]
 ----
 
 
@@ -550,7 +550,7 @@ image::./openscad/esp8266/led-tester.png[]
 
 .Openscad source
 ----
-include::./openscad/esp8266/led-tester.scad[]
+include::./esp8266/led-tester.scad[]
 ----
 
 
@@ -568,7 +568,7 @@ image::./openscad/fritzring/Freez-ring.png[]
 
 .Openscad source
 ----
-include::./openscad/fritzring/Freez-ring.scad[]
+include::./fritzring/Freez-ring.scad[]
 ----
 
 
@@ -581,7 +581,7 @@ image::./openscad/fritzring/fritzcolaadapter.png[]
 
 .Openscad source
 ----
-include::./openscad/fritzring/fritzcolaadapter.scad[]
+include::./fritzring/fritzcolaadapter.scad[]
 ----
 
 
@@ -600,7 +600,7 @@ image::./openscad/geo-test/geoTest.png[]
 
 .Openscad source
 ----
-include::./openscad/geo-test/geoTest.scad[]
+include::./geo-test/geoTest.scad[]
 ----
 
 
@@ -618,7 +618,7 @@ image::./openscad/house-Ikea-Repair/IkeaParts.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Ikea-Repair/IkeaParts.scad[]
+include::./house-Ikea-Repair/IkeaParts.scad[]
 ----
 
 
@@ -631,7 +631,7 @@ image::./openscad/house-Ikea-Repair/cable-clip.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Ikea-Repair/cable-clip.scad[]
+include::./house-Ikea-Repair/cable-clip.scad[]
 ----
 
 
@@ -644,7 +644,7 @@ image::./openscad/house-Ikea-Repair/drill-template.pin-hanger.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Ikea-Repair/drill-template.pin-hanger.scad[]
+include::./house-Ikea-Repair/drill-template.pin-hanger.scad[]
 ----
 
 
@@ -659,7 +659,7 @@ image::./openscad/house-Ikea-Repair/ikeabung.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Ikea-Repair/ikeabung.scad[]
+include::./house-Ikea-Repair/ikeabung.scad[]
 ----
 
 
@@ -677,7 +677,7 @@ image::./openscad/house-Kitchen/KitchenDoorHoleStopper.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/KitchenDoorHoleStopper.scad[]
+include::./house-Kitchen/KitchenDoorHoleStopper.scad[]
 ----
 
 
@@ -690,7 +690,7 @@ image::./openscad/house-Kitchen/draft-holder.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/draft-holder.scad[]
+include::./house-Kitchen/draft-holder.scad[]
 ----
 
 
@@ -703,7 +703,7 @@ image::./openscad/house-Kitchen/fridgeDoorInterimHandle.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/fridgeDoorInterimHandle.scad[]
+include::./house-Kitchen/fridgeDoorInterimHandle.scad[]
 ----
 
 
@@ -716,7 +716,7 @@ image::./openscad/house-Kitchen/hingeAugment.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/hingeAugment.scad[]
+include::./house-Kitchen/hingeAugment.scad[]
 ----
 
 
@@ -729,7 +729,7 @@ image::./openscad/house-Kitchen/microwave-foot.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/microwave-foot.scad[]
+include::./house-Kitchen/microwave-foot.scad[]
 ----
 
 
@@ -742,7 +742,7 @@ image::./openscad/house-Kitchen/plug.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/plug.scad[]
+include::./house-Kitchen/plug.scad[]
 ----
 
 
@@ -755,7 +755,7 @@ image::./openscad/house-Kitchen/skirtingpatch.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/skirtingpatch.scad[]
+include::./house-Kitchen/skirtingpatch.scad[]
 ----
 
 
@@ -768,7 +768,7 @@ image::./openscad/house-Kitchen/spices.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/spices.scad[]
+include::./house-Kitchen/spices.scad[]
 ----
 
 
@@ -781,7 +781,7 @@ image::./openscad/house-Kitchen/strikeplate.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/strikeplate.scad[]
+include::./house-Kitchen/strikeplate.scad[]
 ----
 
 
@@ -794,7 +794,7 @@ image::./openscad/house-Kitchen/strutinsert.png[]
 
 .Openscad source
 ----
-include::./openscad/house-Kitchen/strutinsert.scad[]
+include::./house-Kitchen/strutinsert.scad[]
 ----
 
 
@@ -812,7 +812,7 @@ image::./openscad/house-balcony/andersonMount.png[]
 
 .Openscad source
 ----
-include::./openscad/house-balcony/andersonMount.scad[]
+include::./house-balcony/andersonMount.scad[]
 ----
 
 
@@ -825,7 +825,7 @@ image::./openscad/house-balcony/balcony.png[]
 
 .Openscad source
 ----
-include::./openscad/house-balcony/balcony.scad[]
+include::./house-balcony/balcony.scad[]
 ----
 
 
@@ -838,7 +838,7 @@ image::./openscad/house-balcony/microshed.png[]
 
 .Openscad source
 ----
-include::./openscad/house-balcony/microshed.scad[]
+include::./house-balcony/microshed.scad[]
 ----
 
 
@@ -859,7 +859,7 @@ image::./openscad/house-cieling-spots/lampRing.png[]
 
 .Openscad source
 ----
-include::./openscad/house-cieling-spots/lampRing.scad[]
+include::./house-cieling-spots/lampRing.scad[]
 ----
 
 
@@ -877,7 +877,7 @@ image::./openscad/house-powercover/corner-powercover.png[]
 
 .Openscad source
 ----
-include::./openscad/house-powercover/corner-powercover.scad[]
+include::./house-powercover/corner-powercover.scad[]
 ----
 
 
@@ -895,7 +895,7 @@ image::./openscad/knob/knob.png[]
 
 .Openscad source
 ----
-include::./openscad/knob/knob.scad[]
+include::./knob/knob.scad[]
 ----
 
 
@@ -913,7 +913,7 @@ image::./openscad/laserRig/cardholder.png[]
 
 .Openscad source
 ----
-include::./openscad/laserRig/cardholder.scad[]
+include::./laserRig/cardholder.scad[]
 ----
 
 
@@ -931,7 +931,7 @@ image::./openscad/led-Casing/CasingLED.png[]
 
 .Openscad source
 ----
-include::./openscad/led-Casing/CasingLED.scad[]
+include::./led-Casing/CasingLED.scad[]
 ----
 
 
@@ -944,7 +944,7 @@ image::./openscad/led-Casing/ledClip.png[]
 
 .Openscad source
 ----
-include::./openscad/led-Casing/ledClip.scad[]
+include::./led-Casing/ledClip.scad[]
 ----
 
 
@@ -962,7 +962,7 @@ image::./openscad/magsafe/magsafeMagnetRing.png[]
 
 .Openscad source
 ----
-include::./openscad/magsafe/magsafeMagnetRing.scad[]
+include::./magsafe/magsafeMagnetRing.scad[]
 ----
 
 
@@ -980,7 +980,7 @@ image::./openscad/midleton/internal-volume.png[]
 
 .Openscad source
 ----
-include::./openscad/midleton/internal-volume.scad[]
+include::./midleton/internal-volume.scad[]
 ----
 
 
@@ -993,7 +993,7 @@ image::./openscad/midleton/midletoninset.png[]
 
 .Openscad source
 ----
-include::./openscad/midleton/midletoninset.scad[]
+include::./midleton/midletoninset.scad[]
 ----
 
 
@@ -1006,7 +1006,7 @@ image::./openscad/midleton/test.png[]
 
 .Openscad source
 ----
-include::./openscad/midleton/test.scad[]
+include::./midleton/test.scad[]
 ----
 
 
@@ -1024,7 +1024,7 @@ image::./openscad/monitor/buttonBack.png[]
 
 .Openscad source
 ----
-include::./openscad/monitor/buttonBack.scad[]
+include::./monitor/buttonBack.scad[]
 ----
 
 
@@ -1037,7 +1037,7 @@ image::./openscad/monitor/housing.png[]
 
 .Openscad source
 ----
-include::./openscad/monitor/housing.scad[]
+include::./monitor/housing.scad[]
 ----
 
 
@@ -1050,7 +1050,7 @@ image::./openscad/monitor/screen_mounting_tabs.png[]
 
 .Openscad source
 ----
-include::./openscad/monitor/screen_mounting_tabs.scad[]
+include::./monitor/screen_mounting_tabs.scad[]
 ----
 
 
@@ -1059,18 +1059,15 @@ include::./openscad/monitor/screen_mounting_tabs.scad[]
 
 
 
-==== Library-container - 3D Object
+==== container - Library
 
 
 This is the Library for the case.
 I sourced the methods out so as to be able to re-use them better.
 
-.image
-image::./openscad/odroid-case/Library-container.png[]
-
 .Openscad source
 ----
-include::./openscad/odroid-case/Library-container.scad[]
+include::./odroid-case/Library-container.scad[]
 ----
 
 
@@ -1085,7 +1082,7 @@ image::./openscad/odroid-case/case.png[]
 
 .Openscad source
 ----
-include::./openscad/odroid-case/case.scad[]
+include::./odroid-case/case.scad[]
 ----
 
 
@@ -1109,7 +1106,7 @@ image::./openscad/openai/esp8266case-chatgpt.png[]
 
 .Openscad source
 ----
-include::./openscad/openai/esp8266case-chatgpt.scad[]
+include::./openai/esp8266case-chatgpt.scad[]
 ----
 
 
@@ -1127,7 +1124,7 @@ image::./openscad/openai/solar-generator-chatgpt.png[]
 
 .Openscad source
 ----
-include::./openscad/openai/solar-generator-chatgpt.scad[]
+include::./openai/solar-generator-chatgpt.scad[]
 ----
 
 
@@ -1141,7 +1138,7 @@ image::./openscad/openai/teacup-chatgpt.png[]
 
 .Openscad source
 ----
-include::./openscad/openai/teacup-chatgpt.scad[]
+include::./openai/teacup-chatgpt.scad[]
 ----
 
 
@@ -1164,7 +1161,7 @@ image::./openscad/piZero/RPI_zero_Cluster_mounting_bracket_power.png[]
 
 .Openscad source
 ----
-include::./openscad/piZero/RPI_zero_Cluster_mounting_bracket_power.scad[]
+include::./piZero/RPI_zero_Cluster_mounting_bracket_power.scad[]
 ----
 
 
@@ -1177,7 +1174,7 @@ image::./openscad/piZero/RPI_zero_Cluster_mounting_bracket_v2.png[]
 
 .Openscad source
 ----
-include::./openscad/piZero/RPI_zero_Cluster_mounting_bracket_v2.scad[]
+include::./piZero/RPI_zero_Cluster_mounting_bracket_v2.scad[]
 ----
 
 
@@ -1191,7 +1188,7 @@ image::./openscad/piZero/RPi_zero_mount.png[]
 
 .Openscad source
 ----
-include::./openscad/piZero/RPi_zero_mount.scad[]
+include::./piZero/RPi_zero_mount.scad[]
 ----
 
 
@@ -1204,7 +1201,7 @@ image::./openscad/piZero/laserMount.png[]
 
 .Openscad source
 ----
-include::./openscad/piZero/laserMount.scad[]
+include::./piZero/laserMount.scad[]
 ----
 
 
@@ -1217,7 +1214,7 @@ image::./openscad/piZero/piZeroCluster-power.png[]
 
 .Openscad source
 ----
-include::./openscad/piZero/piZeroCluster-power.scad[]
+include::./piZero/piZeroCluster-power.scad[]
 ----
 
 
@@ -1230,7 +1227,7 @@ image::./openscad/piZero/upsmountpluscam.png[]
 
 .Openscad source
 ----
-include::./openscad/piZero/upsmountpluscam.scad[]
+include::./piZero/upsmountpluscam.scad[]
 ----
 
 
@@ -1293,7 +1290,7 @@ image::./openscad/projector/Control-Electronics.png[]
 
 .Openscad source
 ----
-include::./openscad/projector/Control-Electronics.scad[]
+include::./projector/Control-Electronics.scad[]
 ----
 
 
@@ -1317,7 +1314,7 @@ image::./openscad/projector/lid.png[]
 
 .Openscad source
 ----
-include::./openscad/projector/lid.scad[]
+include::./projector/lid.scad[]
 ----
 
 
@@ -1335,7 +1332,7 @@ image::./openscad/rack/example-rack.png[]
 
 .Openscad source
 ----
-include::./openscad/rack/example-rack.scad[]
+include::./rack/example-rack.scad[]
 ----
 
 
@@ -1348,7 +1345,7 @@ image::./openscad/rack/include-Modules-v1.png[]
 
 .Openscad source
 ----
-include::./openscad/rack/include-Modules-v1.scad[]
+include::./rack/include-Modules-v1.scad[]
 ----
 
 
@@ -1361,7 +1358,7 @@ image::./openscad/rack/include-Settings-rack-42RU-twin-80x120x200.png[]
 
 .Openscad source
 ----
-include::./openscad/rack/include-Settings-rack-42RU-twin-80x120x200.scad[]
+include::./rack/include-Settings-rack-42RU-twin-80x120x200.scad[]
 ----
 
 
@@ -1374,7 +1371,7 @@ image::./openscad/rack/logo-VSR.png[]
 
 .Openscad source
 ----
-include::./openscad/rack/logo-VSR.scad[]
+include::./rack/logo-VSR.scad[]
 ----
 
 
@@ -1396,7 +1393,7 @@ image::./openscad/rePhone/RePhone_ALL.png[]
 
 .Openscad source
 ----
-include::./openscad/rePhone/RePhone_ALL.scad[]
+include::./rePhone/RePhone_ALL.scad[]
 ----
 
 
@@ -1409,7 +1406,7 @@ image::./openscad/rePhone/RePhone_handset.png[]
 
 .Openscad source
 ----
-include::./openscad/rePhone/RePhone_handset.scad[]
+include::./rePhone/RePhone_handset.scad[]
 ----
 
 
@@ -1422,7 +1419,7 @@ image::./openscad/rePhone/xadow.png[]
 
 .Openscad source
 ----
-include::./openscad/rePhone/xadow.scad[]
+include::./rePhone/xadow.scad[]
 ----
 
 
@@ -1440,7 +1437,7 @@ image::./openscad/reolink/doorbell-mount.png[]
 
 .Openscad source
 ----
-include::./openscad/reolink/doorbell-mount.scad[]
+include::./reolink/doorbell-mount.scad[]
 ----
 
 
@@ -1458,7 +1455,7 @@ image::./openscad/schuko/plug2.png[]
 
 .Openscad source
 ----
-include::./openscad/schuko/plug2.scad[]
+include::./schuko/plug2.scad[]
 ----
 
 
@@ -1471,7 +1468,7 @@ image::./openscad/schuko/schuko-plug.png[]
 
 .Openscad source
 ----
-include::./openscad/schuko/schuko-plug.scad[]
+include::./schuko/schuko-plug.scad[]
 ----
 
 
@@ -1484,7 +1481,7 @@ image::./openscad/schuko/schuko.png[]
 
 .Openscad source
 ----
-include::./openscad/schuko/schuko.scad[]
+include::./schuko/schuko.scad[]
 ----
 
 
@@ -1502,7 +1499,7 @@ image::./openscad/shutterholders/shutterholder.png[]
 
 .Openscad source
 ----
-include::./openscad/shutterholders/shutterholder.scad[]
+include::./shutterholders/shutterholder.scad[]
 ----
 
 
@@ -1511,16 +1508,13 @@ include::./openscad/shutterholders/shutterholder.scad[]
 
 
 
-==== AluminumExtrusionProfile - 3D Object
+==== AluminumExtrusionProfile - Library
 
 
-
-.image
-image::./openscad/spool-holder/AluminumExtrusionProfile.png[]
 
 .Openscad source
 ----
-include::./openscad/spool-holder/AluminumExtrusionProfile.scad[]
+include::./spool-holder/Library-AluminumExtrusionProfile.scad[]
 ----
 
 
@@ -1533,7 +1527,7 @@ image::./openscad/spool-holder/ender3-led-mount.png[]
 
 .Openscad source
 ----
-include::./openscad/spool-holder/ender3-led-mount.scad[]
+include::./spool-holder/ender3-led-mount.scad[]
 ----
 
 
@@ -1546,7 +1540,7 @@ image::./openscad/spool-holder/spool.png[]
 
 .Openscad source
 ----
-include::./openscad/spool-holder/spool.scad[]
+include::./spool-holder/spool.scad[]
 ----
 
 
@@ -1564,7 +1558,7 @@ image::./openscad/tesa/tesa.png[]
 
 .Openscad source
 ----
-include::./openscad/tesa/tesa.scad[]
+include::./tesa/tesa.scad[]
 ----
 
 
@@ -1582,6 +1576,6 @@ image::./openscad/thumb-screw/Knurl.png[]
 
 .Openscad source
 ----
-include::./openscad/thumb-screw/Knurl.scad[]
+include::./thumb-screw/Knurl.scad[]
 ----
 
