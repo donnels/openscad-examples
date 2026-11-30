@@ -343,3 +343,14 @@ module slot_opening(slot, fillet, channel_depth, square_size, outer_channel_open
         translate([0 + (outer_channel_opening/2) - fillet, square_size/2 - channel_depth + fillet, 0]) circle(fillet);
   }
 }
+
+// Standalone-build guard: when included by a model, that model sets
+// library = true before the include. When built directly, emit a small
+// diagnostic object so automated image/STL exports do not fail on emptiness.
+if (library) {
+    // Module library: intentionally no top-level geometry.
+} else {
+    echo("Building a library as a standalone file.");
+    linear_extrude(height = 1)
+        text("Library: AluminumExtrusionProfile", size = 4);
+}
