@@ -165,8 +165,12 @@ jobs:
 
       - name: Make the PDFs and HTMLs
         run: |
-          docker run --rm -v "$PWD":/documents/ "$container_asciidoc" asciidoctor-pdf -D /documents/docs *.asciidoc
-          docker run --rm -v "$PWD":/documents/ "$container_asciidoc" asciidoctor -D /documents/docs *.asciidoc
+          # Treat Asciidoctor warnings (including unresolved includes) as build failures.
+          # This prevents publishing PDFs/HTML with missing source or assets.
+          docker run --rm -v "$PWD":/documents/ "$container_asciidoc" \
+            asciidoctor-pdf -W --failure-level WARN -D /documents/docs *.asciidoc
+          docker run --rm -v "$PWD":/documents/ "$container_asciidoc" \
+            asciidoctor -W --failure-level WARN -D /documents/docs *.asciidoc
 
       - name: Check for modified files
         id: git-check
