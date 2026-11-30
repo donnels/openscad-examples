@@ -103,6 +103,13 @@ jobs:
           # Expand affected projects to their models. A project-level change
           # takes precedence over an individual-model change in that project.
           while IFS= read -r -d '' project; do
+            # A directory may have been renamed or removed in this commit.
+            # Deleted paths are still present in the diff, but not in the
+            # checked-out tree, so only expand projects that still exist.
+            if [[ ! -d "$project" ]]; then
+              echo "Skipping removed project directory: $project"
+              continue
+            fi
             find "$project" -type f -name '*.scad' -print0 >> /tmp/models-to-build
           done < /tmp/projects-to-build
 
