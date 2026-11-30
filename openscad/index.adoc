@@ -231,6 +231,19 @@ include::./Kitchen/fridgeDoorInterimHandle.scad[]
 ----
 
 
+==== microwave-foot - 3D Object
+
+
+
+.image
+image::./openscad/Kitchen/microwave-foot.png[]
+
+.Openscad source
+----
+include::./Kitchen/microwave-foot.scad[]
+----
+
+
 ==== spices - 3D Object
 
 
@@ -848,6 +861,24 @@ image::./openscad/knob/knob.png[]
 .Openscad source
 ----
 include::./knob/knob.scad[]
+----
+
+
+=== laserRig - Project
+
+
+
+
+==== cardholder - 3D Object
+
+
+
+.image
+image::./openscad/laserRig/cardholder.png[]
+
+.Openscad source
+----
+include::./laserRig/cardholder.scad[]
 ----
 
 
