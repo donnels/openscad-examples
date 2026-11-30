@@ -8,6 +8,7 @@ on:
       - 'openscad/**'
       - '**.adoc'
       - '**.asciidoc'
+      - '.force-rebuild'
       - '.github/workflows/adoc.yml'
     branches: [ "main" ]
     tags: [ 'v*.*.*' ]
@@ -49,13 +50,24 @@ jobs:
             head="$PUSH_HEAD_SHA"
           fi
 
+          # .force-rebuild is a one-shot request: build every model, then
+          # remove the marker so the generated-output commit consumes it.
+          if [[ -f .force-rebuild ]]; then
+            echo "Found .force-rebuild; scheduling every OpenSCAD model."
+            find openscad -type f -name '*.scad' -print0 |
+              while IFS= read -r -d '' model; do
+                printf '%s\\0' "${model#openscad/}"
+              done > /tmp/models-to-build
+            : > /tmp/projects-to-build
+            : > /tmp/models-to-delete
+            rm .force-rebuild
           # A first push has an all-zero "before" SHA. In that case, build
           # everything once because there is no prior tree to compare.
-          if [[ -z "$base" || "$base" =~ ^0+$ ]]; then
+          elif [[ -z "$base" || "$base" =~ ^0+$ ]]; then
             echo "No usable base commit; treating this as an initial build."
             find openscad -type f -name '*.scad' -print0 |
               while IFS= read -r -d '' model; do
-                printf '%s\0' "${model#openscad/}"
+                printf '%s\\0' "${model#openscad/}"
               done > /tmp/models-to-build
             : > /tmp/projects-to-build
             : > /tmp/models-to-delete
@@ -74,16 +86,16 @@ jobs:
               fi
 
               if [[ ! -e "$path" && "$path" == *.scad ]]; then
-                printf '%s\0' "$path" >> /tmp/models-to-delete
+                printf '%s\\0' "$path" >> /tmp/models-to-delete
                 continue
               fi
 
               if [[ "$path" == *.scad ]]; then
-                printf '%s\0' "$relative" >> /tmp/models-to-build
+                printf '%s\\0' "$relative" >> /tmp/models-to-build
               elif [[ "$project" != "." ]]; then
                 # A non-SCAD source/asset change affects its containing
                 # project, so rebuild every model in that project.
-                printf '%s\0' "$project" >> /tmp/projects-to-build
+                printf '%s\\0' "$project" >> /tmp/projects-to-build
               fi
             done < /tmp/changed-paths
           fi
@@ -131,15 +143,15 @@ jobs:
             model_name="${model_file%.scad}"
 
             echo "Building $relative"
-            docker run --rm \
-              --volume "$PWD/$model_dir:/data" \
-              "$container_openscad" \
-              openscad --imgsize 1280,720 --colorscheme Tomorrow \
+            docker run --rm \\
+              --volume "$PWD/$model_dir:/data" \\
+              "$container_openscad" \\
+              openscad --imgsize 1280,720 --colorscheme Tomorrow \\
               -o "/data/$model_name.png" "/data/$model_file"
 
-            docker run --rm \
-              --volume "$PWD/$model_dir:/data" \
-              "$container_openscad" \
+            docker run --rm \\
+              --volume "$PWD/$model_dir:/data" \\
+              "$container_openscad" \\
               openscad -o "/data/$model_name.stl" "/data/$model_file"
           done < /tmp/models-to-build
 
