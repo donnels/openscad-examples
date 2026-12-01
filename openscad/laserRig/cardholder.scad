@@ -19,7 +19,7 @@ module card (dimensions,cornerR){
 difference(){
     cube(cardDim -[0,0,3]+boxOff);
     translate (boxOff/4) cube(cardDim+boxOff/2);
-    translate ([0, cardDim.y/2-fingerSpace/2+(boxOff.y/2), boxOff.z/4]) translate([-wiggle, -wiggle, 0]) cube([cardDim.x+boxOff.x+(wiggle*3), fingerSpace, cardDim.z]);
+    #translate ([0, cardDim.y/2-fingerSpace/2+(boxOff.y/2), boxOff.z/4]) translate([-wiggle, -wiggle, 0]) cube([cardDim.x+boxOff.x+(wiggle*3), fingerSpace, cardDim.z + wiggle]);
 }
 difference(){
     translate ([-12-boxOff.x,0,0]) cube([12,94,cardDim.z-boxOff.z]+boxOff);    

@@ -1,24 +1,42 @@
+ifndef::book-flag[]
+= OpenSCAD model catalog
+:toc:
+:localdir: ./
+endif::book-flag[]
 
-=== Amplifier - Project
+ifdef::book-flag[]
+:openscad-parent-localdir: {localdir}
+:openscad-parent-imagesdir: {imagesdir}
+:localdir: ./openscad/
+endif::book-flag[]
+:imagesdir: {localdir}
+
+
+== Amplifier - Project
 
 
 
 
-==== VacuumPCBbase - 3D Object
+=== VacuumPCBbase - 3D Object
 
 The base for the PCB to sit on in the Box.
 It's needed to raise the PCB so that the Tubes are on (better) display out of the top of the lid.
 
 .image
-image::./openscad/Amplifier/VacuumPCBbase.png[]
+image::Amplifier/VacuumPCBbase.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Amplifier/VacuumPCBbase.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Amplifier/VacuumPCBbase.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== VacuumPreAmplifierBase - 3D Object
+=== VacuumPreAmplifierBase - 3D Object
 
 
 housing a retro vacuum tube china preamp.
@@ -26,122 +44,121 @@ Have a nice wooden box that is looking for some use as a housing The pre-amp is 
 I've created an openscad model of the Box based on some measurments with a calliper. The model is designed to help asses where to drill holes and to print a guide to drill the holes. The preamp has a power input (12v~) an in and an output (headphone jack) and a Volume potentiometer. Also the housing is to expose the Vacuum Tubes to the interested viewer. Since the lid is hinged and the relative position of the tubes to the lid, when opening, is difficult to eyeball the model was created to try out different Hole placments as well as providing a template for Drill guides.
 
 .image
-image::./openscad/Amplifier/VacuumPreAmplifierBase.png[]
+image::Amplifier/VacuumPreAmplifierBase.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Amplifier/VacuumPreAmplifierBase.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Amplifier/VacuumPreAmplifierBase.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== berlinbutton - 3D Object
+=== berlinbutton - 3D Object
 
-Slicing this with cura doesn't generate supports. 
-And I tried hard. 
+Slicing this with cura doesn't generate supports.
+And I tried hard.
 Problem is that the brim in this object needs a support.
 When one looks at it under the microscope the first and even second and third layer are off at the corner they start at.
 Cura just refuses to generate a support.
 There is a 2-3 layer hang. not good!
 
 .image
-image::./openscad/Amplifier/berlinbutton.png[]
+image::Amplifier/berlinbutton.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Amplifier/berlinbutton.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Amplifier/berlinbutton.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== vacuumRadioCase - 3D Object
+=== vacuumRadioCase - 3D Object
 
 Mount for the separte Vacuum tube radio kit mounted into a bamboo case.
 This is for the replacement lid with markings and mounting holes for the switches etc.
 
 .image
-image::./openscad/Amplifier/vacuumRadioCase.png[]
+image::Amplifier/vacuumRadioCase.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Amplifier/vacuumRadioCase.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Amplifier/vacuumRadioCase.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== Jetson - Project
-
-
-
-
-==== geekworm - 3D Object
-
-
-
-.image
-image::./openscad/Jetson/geekworm.png[]
-
-.Openscad source
-----
-include::./Jetson/geekworm.scad[]
-----
-
-
-==== power-ring - 3D Object
-
-
-
-.image
-image::./openscad/Jetson/power-ring.png[]
-
-.Openscad source
-----
-include::./Jetson/power-ring.scad[]
-----
-
-
-=== Models-and-toys - Project
+== Models-and-toys - Project
 
 
 
 
-==== Axle - 3D Object
+=== Axle - 3D Object
 
 required a screw and didn't have one.
 
 .image
-image::./openscad/Models-and-toys/Axle.png[]
+image::Models-and-toys/Axle.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/Axle.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/Axle.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== bierbank - 3D Object
+=== bierbank - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/bierbank.png[]
+image::Models-and-toys/bierbank.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/bierbank.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/bierbank.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== blade - 3D Object
+=== blade - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/blade.png[]
+image::Models-and-toys/blade.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/blade.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/blade.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== crossguard - 3D Object
+=== crossguard - 3D Object
 
 This is for a plastic play "Katana" sword to make it more like a "One Piece" "Gryphon" sword.
 The tiff files are the original sword cross guard from both sides so as to extrude the mounting holes for the handle and the sword.
@@ -151,367 +168,1142 @@ Then from SVG to STL.
 Then in openscad to subtract te shapes from the crossguard and to send it off to Cura and then to octoprint.
 
 .image
-image::./openscad/Models-and-toys/crossguard.png[]
+image::Models-and-toys/crossguard.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/crossguard.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/crossguard.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== hilt - 3D Object
+=== hilt - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/hilt.png[]
+image::Models-and-toys/hilt.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/hilt.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/hilt.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== koord-rund - 3D Object
+=== koord-rund - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/koord-rund.png[]
+image::Models-and-toys/koord-rund.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/koord-rund.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/koord-rund.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== koordinaten - 3D Object
+=== koordinaten - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/koordinaten.png[]
+image::Models-and-toys/koordinaten.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/koordinaten.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/koordinaten.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== mini-link-sword-stand - 3D Object
+=== mini-link-sword-stand - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/mini-link-sword-stand.png[]
+image::Models-and-toys/mini-link-sword-stand.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/mini-link-sword-stand.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/mini-link-sword-stand.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== mountingplateaircraftmotor - 3D Object
+=== mountingplateaircraftmotor - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/mountingplateaircraftmotor.png[]
+image::Models-and-toys/mountingplateaircraftmotor.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/mountingplateaircraftmotor.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/mountingplateaircraftmotor.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== photometer - 3D Object
+=== photometer - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/photometer.png[]
+image::Models-and-toys/photometer.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/photometer.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/photometer.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== steeringaxle - 3D Object
+=== steeringaxle - 3D Object
 
 
 
 .image
-image::./openscad/Models-and-toys/steeringaxle.png[]
+image::Models-and-toys/steeringaxle.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Models-and-toys/steeringaxle.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Models-and-toys/steeringaxle.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== Network - Project
+== Network - Project
 
 
 
 
-==== test - 3D Object
+=== test - 3D Object
 
 
 
 .image
-image::./openscad/Network/test.png[]
+image::Network/test.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Network/test.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Network/test.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== RollHolder - Project
+== RollHolder - Project
 
 
 
 
-==== rollholder - 3D Object
+== SWD - Project
 
 
 
-.image
-image::./openscad/RollHolder/rollholder.png[]
 
-.Openscad source
-----
-include::./RollHolder/rollholder.scad[]
-----
-
-
-==== stopfen - 3D Object
+=== swd-cube - 3D Object
 
 
 
 .image
-image::./openscad/RollHolder/stopfen.png[]
+image::SWD/swd-cube.png[]
 
-.Openscad source
-----
-include::./RollHolder/stopfen.scad[]
-----
-
-
-=== SWD - Project
-
-
-
-
-==== swd-cube - 3D Object
-
-
-
-.image
-image::./openscad/SWD/swd-cube.png[]
-
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./SWD/swd-cube.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./SWD/swd-cube.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== Test - Project
+== Test - Project
 
 
 
 
-==== Test - 3D Object
+=== Test - 3D Object
 
 Just a simple example and also used as the logo for this repo.
 
 .image
-image::./openscad/Test/Test.png[]
+image::Test/Test.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Test/Test.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Test/Test.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== Thinkpad_logo - 3D Object
+=== Thinkpad_logo - 3D Object
 
 
 
 .image
-image::./openscad/Test/Thinkpad_logo.png[]
+image::Test/Thinkpad_logo.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Test/Thinkpad_logo.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Test/Thinkpad_logo.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== vectorbox-test - 3D Object
+=== vectorbox-test - 3D Object
 
 
 
 .image
-image::./openscad/Test/vectorbox-test.png[]
+image::Test/vectorbox-test.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Test/vectorbox-test.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Test/vectorbox-test.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== ThingsByOthers - Project
+== ThingsByOthers - Project
 
 
 
 
-==== SQ11-15 - 3D Object
+=== SQ11-15 - 3D Object
 
 
 
 .image
-image::./openscad/ThingsByOthers/SQ11-15.png[]
+image::ThingsByOthers/SQ11-15.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./ThingsByOthers/SQ11-15.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./ThingsByOthers/SQ11-15.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== Terrain - 3D Object
+=== Terrain - 3D Object
 
 
 
 .image
-image::./openscad/ThingsByOthers/Terrain.png[]
+image::ThingsByOthers/Terrain.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./ThingsByOthers/Terrain.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./ThingsByOthers/Terrain.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== Topology - 3D Object
+=== Topology - 3D Object
 
 
 
 .image
-image::./openscad/ThingsByOthers/Topology.png[]
+image::ThingsByOthers/Topology.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./ThingsByOthers/Topology.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./ThingsByOthers/Topology.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== notmine1 - 3D Object
+=== notmine1 - 3D Object
 
 
 
 .image
-image::./openscad/ThingsByOthers/notmine1.png[]
+image::ThingsByOthers/notmine1.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./ThingsByOthers/notmine1.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./ThingsByOthers/notmine1.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== velcro - 3D Object
+=== velcro - 3D Object
 
 
 
 .image
-image::./openscad/ThingsByOthers/velcro.png[]
+image::ThingsByOthers/velcro.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./ThingsByOthers/velcro.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./ThingsByOthers/velcro.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== VSAGCRD-Logo - Project
+== VSAGCRD-Logo - Project
 
 
 
 
-==== vsagcrd - 3D Object
+=== vsagcrd - 3D Object
 
 
 
 .image
-image::./openscad/VSAGCRD-Logo/vsagcrd.png[]
+image::VSAGCRD-Logo/vsagcrd.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./VSAGCRD-Logo/vsagcrd.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./VSAGCRD-Logo/vsagcrd.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== Vacuum-rig-adapter - Project
+== Vacuum-rig-adapter - Project
 
 
 
 
-==== Hose_Adaptor - 3D Object
+=== Hose_Adaptor - 3D Object
 
 
 Not one of mine:
-Created by Paul Tibble - 18/7/19            
+Created by Paul Tibble - 18/7/19
 * https://www.thingiverse.com/Paul_Tibble/about
 
 .image
-image::./openscad/Vacuum-rig-adapter/Hose_Adaptor.png[]
+image::Vacuum-rig-adapter/Hose_Adaptor.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./Vacuum-rig-adapter/Hose_Adaptor.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./Vacuum-rig-adapter/Hose_Adaptor.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== bcn3d - Project
+== compute-Jetson - Project
 
 
 
 
-==== bcn3d-cam-mount - 3D Object
+=== geekworm - 3D Object
 
 
 
 .image
-image::./openscad/bcn3d/bcn3d-cam-mount.png[]
+image::compute-Jetson/geekworm.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
-include::./bcn3d/bcn3d-cam-mount.scad[]
+include::./compute-Jetson/geekworm.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-Jetson/geekworm.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== cookie-press - Project
+=== power-ring - 3D Object
+
+
+
+.image
+image::compute-Jetson/power-ring.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-Jetson/power-ring.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-Jetson/power-ring.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== compute-monitor - Project
 
 
 
 
-==== star - 3D Object
+=== buttonBack - 3D Object
+
+Button backing for the monitor.
+
+.image
+image::compute-monitor/buttonBack.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-monitor/buttonBack.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-monitor/buttonBack.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== housing - 3D Object
+
+
+
+.image
+image::compute-monitor/housing.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-monitor/housing.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-monitor/housing.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== screen_mounting_tabs - 3D Object
+
+
+
+.image
+image::compute-monitor/screen_mounting_tabs.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-monitor/screen_mounting_tabs.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-monitor/screen_mounting_tabs.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== compute-piZero - Project
+
+
+* Required for a rpi zero cluster
+* need to add a few extra parts
+** a holder for a USB hub
+** A holder for the PSU
+** some extra stuff
+
+
+=== RPI_zero_Cluster_mounting_bracket_power - 3D Object
+
+
+
+.image
+image::compute-piZero/RPI_zero_Cluster_mounting_bracket_power.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-piZero/RPI_zero_Cluster_mounting_bracket_power.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-piZero/RPI_zero_Cluster_mounting_bracket_power.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== RPI_zero_Cluster_mounting_bracket_v2 - 3D Object
+
+
+
+.image
+image::compute-piZero/RPI_zero_Cluster_mounting_bracket_v2.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-piZero/RPI_zero_Cluster_mounting_bracket_v2.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-piZero/RPI_zero_Cluster_mounting_bracket_v2.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== RPi_zero_mount - 3D Object
+
+This also is NOT one of mine but I've cleaned it up a bit as it wasn't displaying correctly. I needed it for a pi cluster and as it's quite good I didn't reinvent the wheel here.
+
+.image
+image::compute-piZero/RPi_zero_mount.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-piZero/RPi_zero_mount.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-piZero/RPi_zero_mount.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== piZeroCluster-power - 3D Object
+
+
+
+.image
+image::compute-piZero/piZeroCluster-power.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-piZero/piZeroCluster-power.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-piZero/piZeroCluster-power.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== compute-rack - Project
+
+
+
+
+=== example-rack - 3D Object
+
+This is an openscad library and some examples used to display racks.
+
+.image
+image::compute-rack/example-rack.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-rack/example-rack.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-rack/example-rack.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== include-Modules-v1 - 3D Object
+
+
+
+.image
+image::compute-rack/include-Modules-v1.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-rack/include-Modules-v1.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-rack/include-Modules-v1.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== include-Settings-rack-42RU-twin-80x120x200 - 3D Object
+
+
+
+.image
+image::compute-rack/include-Settings-rack-42RU-twin-80x120x200.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-rack/include-Settings-rack-42RU-twin-80x120x200.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-rack/include-Settings-rack-42RU-twin-80x120x200.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== logo-VSR - 3D Object
+
+
+
+.image
+image::compute-rack/logo-VSR.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./compute-rack/logo-VSR.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./compute-rack/logo-VSR.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== cookie-press - Project
+
+
+
+
+=== star - 3D Object
 
 Just a test to see if one can print shapes for a cookie press.
 
 .image
-image::./openscad/cookie-press/star.png[]
+image::cookie-press/star.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./cookie-press/star.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./cookie-press/star.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== desk - Project
+== fritzring - Project
 
 
 
 
-==== fastener - 3D Object
+=== Freez-ring - 3D Object
+
+
+
+.image
+image::fritzring/Freez-ring.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./fritzring/Freez-ring.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./fritzring/Freez-ring.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== fritzcolaadapter - 3D Object
+
+
+
+.image
+image::fritzring/fritzcolaadapter.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./fritzring/fritzcolaadapter.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./fritzring/fritzcolaadapter.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== geo-test - Project
+
+
+
+
+=== geoTest - 3D Object
+
+This is not one of mine and I just kiked it as a good example.
+I did correct some mistakes in it though.
+
+.image
+image::geo-test/geoTest.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./geo-test/geoTest.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./geo-test/geoTest.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== house-Ikea-Repair - Project
+
+
+
+
+=== IkeaParts - 3D Object
+
+
+
+.image
+image::house-Ikea-Repair/IkeaParts.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Ikea-Repair/IkeaParts.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Ikea-Repair/IkeaParts.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== cable-clip - 3D Object
+
+
+
+.image
+image::house-Ikea-Repair/cable-clip.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Ikea-Repair/cable-clip.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Ikea-Repair/cable-clip.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== drill-template.pin-hanger - 3D Object
+
+
+
+.image
+image::house-Ikea-Repair/drill-template.pin-hanger.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Ikea-Repair/drill-template.pin-hanger.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Ikea-Repair/drill-template.pin-hanger.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== ikeabung - 3D Object
+
+This was a replacement foot for an IKEA shelf.
+
+The actual foot was screwed in with a bolt on the underside.
+
+.image
+image::house-Ikea-Repair/ikeabung.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Ikea-Repair/ikeabung.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Ikea-Repair/ikeabung.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== house-Kitchen - Project
+
+
+
+
+=== KitchenDoorHoleStopper - 3D Object
+
+
+
+.image
+image::house-Kitchen/KitchenDoorHoleStopper.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/KitchenDoorHoleStopper.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/KitchenDoorHoleStopper.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== draft-holder - 3D Object
+
+
+
+.image
+image::house-Kitchen/draft-holder.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/draft-holder.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/draft-holder.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== fridgeDoorInterimHandle - 3D Object
+
+
+
+.image
+image::house-Kitchen/fridgeDoorInterimHandle.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/fridgeDoorInterimHandle.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/fridgeDoorInterimHandle.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== hingeAugment - 3D Object
+
+
+
+.image
+image::house-Kitchen/hingeAugment.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/hingeAugment.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/hingeAugment.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== microwave-foot - 3D Object
+
+
+
+.image
+image::house-Kitchen/microwave-foot.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/microwave-foot.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/microwave-foot.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== plug - 3D Object
+
+
+
+.image
+image::house-Kitchen/plug.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/plug.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/plug.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== skirtingpatch - 3D Object
+
+
+
+.image
+image::house-Kitchen/skirtingpatch.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/skirtingpatch.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/skirtingpatch.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== spices - 3D Object
+
+
+
+.image
+image::house-Kitchen/spices.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/spices.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/spices.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== strikeplate - 3D Object
+
+
+
+.image
+image::house-Kitchen/strikeplate.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/strikeplate.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/strikeplate.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== strutinsert - 3D Object
+
+
+
+.image
+image::house-Kitchen/strutinsert.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-Kitchen/strutinsert.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-Kitchen/strutinsert.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== house-RollHolder - Project
+
+
+
+
+=== rollholder - 3D Object
+
+
+
+.image
+image::house-RollHolder/rollholder.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-RollHolder/rollholder.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-RollHolder/rollholder.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== stopfen - 3D Object
+
+
+
+.image
+image::house-RollHolder/stopfen.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-RollHolder/stopfen.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-RollHolder/stopfen.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== house-balcony - Project
+
+
+
+
+=== andersonMount - 3D Object
+
+
+
+.image
+image::house-balcony/andersonMount.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-balcony/andersonMount.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-balcony/andersonMount.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== balcony - 3D Object
+
+
+
+.image
+image::house-balcony/balcony.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-balcony/balcony.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-balcony/balcony.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== microshed - 3D Object
+
+
+
+.image
+image::house-balcony/microshed.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-balcony/microshed.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-balcony/microshed.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== house-cieling-spots - Project
+
+
+The spots for the ceiling in Howth needed replacing and the replacement spots had a few millimeters too little radius so that they didn't cover the hole properly in all places.
+The lamp ring was a quick fix that turned out quite well and looks good.
+
+
+=== lampRing - 3D Object
+
+
+This object is not very complex and it's really just a few cylinders laid on top of one another with a few holes cut out for the lamp.
+
+.image
+image::house-cieling-spots/lampRing.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./house-cieling-spots/lampRing.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-cieling-spots/lampRing.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== house-desk - Project
+
+
+
+
+=== fastener - 3D Object
 
 This is a fastener for a writing Desk.
 The idea is to add a magnet to hold it up and to print it so that it does not require a bearing.
@@ -528,715 +1320,48 @@ The idea is to add a magnet to hold it up and to print it so that it does not re
 ** Mounted and working.
 
 .image
-image::./openscad/desk/fastener.png[]
+image::house-desk/fastener.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
-include::./desk/fastener.scad[]
+include::./house-desk/fastener.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-desk/fastener.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== esp8266 - Project
+== house-powercover - Project
 
 
 
 
-==== led-tester - 3D Object
+=== corner-powercover - 3D Object
 
 
 
 .image
-image::./openscad/esp8266/led-tester.png[]
+image::house-powercover/corner-powercover.png[]
 
-.Openscad source
-----
-include::./esp8266/led-tester.scad[]
-----
-
-
-=== fritzring - Project
-
-
-
-
-==== Freez-ring - 3D Object
-
-
-
-.image
-image::./openscad/fritzring/Freez-ring.png[]
-
-.Openscad source
-----
-include::./fritzring/Freez-ring.scad[]
-----
-
-
-==== fritzcolaadapter - 3D Object
-
-
-
-.image
-image::./openscad/fritzring/fritzcolaadapter.png[]
-
-.Openscad source
-----
-include::./fritzring/fritzcolaadapter.scad[]
-----
-
-
-=== geo-test - Project
-
-
-
-
-==== geoTest - 3D Object
-
-This is not one of mine and I just kiked it as a good example.
-I did correct some mistakes in it though.
-
-.image
-image::./openscad/geo-test/geoTest.png[]
-
-.Openscad source
-----
-include::./geo-test/geoTest.scad[]
-----
-
-
-=== house-Ikea-Repair - Project
-
-
-
-
-==== IkeaParts - 3D Object
-
-
-
-.image
-image::./openscad/house-Ikea-Repair/IkeaParts.png[]
-
-.Openscad source
-----
-include::./house-Ikea-Repair/IkeaParts.scad[]
-----
-
-
-==== cable-clip - 3D Object
-
-
-
-.image
-image::./openscad/house-Ikea-Repair/cable-clip.png[]
-
-.Openscad source
-----
-include::./house-Ikea-Repair/cable-clip.scad[]
-----
-
-
-==== drill-template.pin-hanger - 3D Object
-
-
-
-.image
-image::./openscad/house-Ikea-Repair/drill-template.pin-hanger.png[]
-
-.Openscad source
-----
-include::./house-Ikea-Repair/drill-template.pin-hanger.scad[]
-----
-
-
-==== ikeabung - 3D Object
-
-This was a replacement foot for an IKEA shelf.
-
-The actual foot was screwed in with a bolt on the underside.
-
-.image
-image::./openscad/house-Ikea-Repair/ikeabung.png[]
-
-.Openscad source
-----
-include::./house-Ikea-Repair/ikeabung.scad[]
-----
-
-
-=== house-Kitchen - Project
-
-
-
-
-==== KitchenDoorHoleStopper - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/KitchenDoorHoleStopper.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/KitchenDoorHoleStopper.scad[]
-----
-
-
-==== draft-holder - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/draft-holder.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/draft-holder.scad[]
-----
-
-
-==== fridgeDoorInterimHandle - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/fridgeDoorInterimHandle.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/fridgeDoorInterimHandle.scad[]
-----
-
-
-==== hingeAugment - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/hingeAugment.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/hingeAugment.scad[]
-----
-
-
-==== microwave-foot - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/microwave-foot.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/microwave-foot.scad[]
-----
-
-
-==== plug - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/plug.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/plug.scad[]
-----
-
-
-==== skirtingpatch - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/skirtingpatch.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/skirtingpatch.scad[]
-----
-
-
-==== spices - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/spices.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/spices.scad[]
-----
-
-
-==== strikeplate - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/strikeplate.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/strikeplate.scad[]
-----
-
-
-==== strutinsert - 3D Object
-
-
-
-.image
-image::./openscad/house-Kitchen/strutinsert.png[]
-
-.Openscad source
-----
-include::./house-Kitchen/strutinsert.scad[]
-----
-
-
-=== house-balcony - Project
-
-
-
-
-==== andersonMount - 3D Object
-
-
-
-.image
-image::./openscad/house-balcony/andersonMount.png[]
-
-.Openscad source
-----
-include::./house-balcony/andersonMount.scad[]
-----
-
-
-==== balcony - 3D Object
-
-
-
-.image
-image::./openscad/house-balcony/balcony.png[]
-
-.Openscad source
-----
-include::./house-balcony/balcony.scad[]
-----
-
-
-==== microshed - 3D Object
-
-
-
-.image
-image::./openscad/house-balcony/microshed.png[]
-
-.Openscad source
-----
-include::./house-balcony/microshed.scad[]
-----
-
-
-=== house-cieling-spots - Project
-
-
-The spots for the ceiling in Howth needed replacing and the replacement spots had a few millimeters too little radius so that they didn't cover the hole properly in all places.
-The lamp ring was a quick fix that turned out quite well and looks good.
-
-
-==== lampRing - 3D Object
-
-
-This object is not very complex and it's really just a few cylinders laid on top of one another with a few holes cut out for the lamp.
-
-.image
-image::./openscad/house-cieling-spots/lampRing.png[]
-
-.Openscad source
-----
-include::./house-cieling-spots/lampRing.scad[]
-----
-
-
-=== house-powercover - Project
-
-
-
-
-==== corner-powercover - 3D Object
-
-
-
-.image
-image::./openscad/house-powercover/corner-powercover.png[]
-
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./house-powercover/corner-powercover.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-powercover/corner-powercover.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== knob - Project
+== house-projector-control - Project
 
 
 
 
-==== knob - 3D Object
-
-
-
-.image
-image::./openscad/knob/knob.png[]
-
-.Openscad source
-----
-include::./knob/knob.scad[]
-----
-
-
-=== laserRig - Project
-
-
-
-
-==== cardholder - 3D Object
-
-
-
-.image
-image::./openscad/laserRig/cardholder.png[]
-
-.Openscad source
-----
-include::./laserRig/cardholder.scad[]
-----
-
-
-=== led-Casing - Project
-
-
-
-
-==== CasingLED - 3D Object
-
-
-
-.image
-image::./openscad/led-Casing/CasingLED.png[]
-
-.Openscad source
-----
-include::./led-Casing/CasingLED.scad[]
-----
-
-
-==== ledClip - 3D Object
-
-
-
-.image
-image::./openscad/led-Casing/ledClip.png[]
-
-.Openscad source
-----
-include::./led-Casing/ledClip.scad[]
-----
-
-
-=== magsafe - Project
-
-
-
-
-==== magsafeMagnetRing - 3D Object
-
-
-
-.image
-image::./openscad/magsafe/magsafeMagnetRing.png[]
-
-.Openscad source
-----
-include::./magsafe/magsafeMagnetRing.scad[]
-----
-
-
-=== midleton - Project
-
-
-
-
-==== internal-volume - 3D Object
-
-the internal Volume of a presentation box to test ideas on.
-
-.image
-image::./openscad/midleton/internal-volume.png[]
-
-.Openscad source
-----
-include::./midleton/internal-volume.scad[]
-----
-
-
-==== midletoninset - 3D Object
-
-
-
-.image
-image::./openscad/midleton/midletoninset.png[]
-
-.Openscad source
-----
-include::./midleton/midletoninset.scad[]
-----
-
-
-==== test - 3D Object
-
-
-
-.image
-image::./openscad/midleton/test.png[]
-
-.Openscad source
-----
-include::./midleton/test.scad[]
-----
-
-
-=== monitor - Project
-
-
-
-
-==== buttonBack - 3D Object
-
-Button backing for the monitor.
-
-.image
-image::./openscad/monitor/buttonBack.png[]
-
-.Openscad source
-----
-include::./monitor/buttonBack.scad[]
-----
-
-
-==== housing - 3D Object
-
-
-
-.image
-image::./openscad/monitor/housing.png[]
-
-.Openscad source
-----
-include::./monitor/housing.scad[]
-----
-
-
-==== screen_mounting_tabs - 3D Object
-
-
-
-.image
-image::./openscad/monitor/screen_mounting_tabs.png[]
-
-.Openscad source
-----
-include::./monitor/screen_mounting_tabs.scad[]
-----
-
-
-=== odroid-case - Project
-
-
-
-
-==== container - Library
-
-
-This is the Library for the case.
-I sourced the methods out so as to be able to re-use them better.
-
-.Openscad source
-----
-include::./odroid-case/Library-container.scad[]
-----
-
-
-==== case - 3D Object
-
-A case for an odroid handgeld console and accessories.
-
-The edges are rounded and there are cutouts for the parts that protrude from the console.
-
-.image
-image::./openscad/odroid-case/case.png[]
-
-.Openscad source
-----
-include::./odroid-case/case.scad[]
-----
-
-
-=== openai - Project
-
-I decided to have a go to see where openAI's chatGPT has its limits.
-And it does have limits.
-It's intersting to see that while it seems to know what an object might consist of it has a very hard time making the onject in any way accurate.
-In any case it's Interesting.
-
-
-==== esp8266case-chatgpt - 3D Object
-
-This one is also interesting in that it does some difference etc but it's really not a model of a case.
-It looks like it get's the basic premise of subtracting one thing from another etc.
-On the other hand it doesn't seem to have a clue about dimensions.
-Either way an interesting experimt which shows up the limitations of GPT models.
-
-.image
-image::./openscad/openai/esp8266case-chatgpt.png[]
-
-.Openscad source
-----
-include::./openai/esp8266case-chatgpt.scad[]
-----
-
-
-==== solar-generator-chatgpt - 3D Object
-
-This is also an interesting experiment.
-I asked chatGPT to make a solar generator openscad model and this came out.
-On the other hand it seems to be good at figuring out what should be part of a solar generator.
-I'll have to take closer look of what it did here and how hard it is to fix it.
-This could be promising in total but right now it more or less seems to have hit a brick wall that seems to relate to dimensions etc.
-In other words it's good at creating a structure but not so good at understanding the physics of what it made.
-
-.image
-image::./openscad/openai/solar-generator-chatgpt.png[]
-
-.Openscad source
-----
-include::./openai/solar-generator-chatgpt.scad[]
-----
-
-
-==== teacup-chatgpt - 3D Object
-
-What chatGPT thinks a teacup could look like in openscad.
-It's interesting to see that it's sructured and syntacticly more or less correct but is also not a tea cup.
-
-.image
-image::./openscad/openai/teacup-chatgpt.png[]
-
-.Openscad source
-----
-include::./openai/teacup-chatgpt.scad[]
-----
-
-
-=== piZero - Project
-
-
-* Required for a rpi zero cluster
-* need to add a few extra parts
-** a holder for a USB hub
-** A holder for the PSU
-** some extra stuff
-
-
-==== RPI_zero_Cluster_mounting_bracket_power - 3D Object
-
-
-
-.image
-image::./openscad/piZero/RPI_zero_Cluster_mounting_bracket_power.png[]
-
-.Openscad source
-----
-include::./piZero/RPI_zero_Cluster_mounting_bracket_power.scad[]
-----
-
-
-==== RPI_zero_Cluster_mounting_bracket_v2 - 3D Object
-
-
-
-.image
-image::./openscad/piZero/RPI_zero_Cluster_mounting_bracket_v2.png[]
-
-.Openscad source
-----
-include::./piZero/RPI_zero_Cluster_mounting_bracket_v2.scad[]
-----
-
-
-==== RPi_zero_mount - 3D Object
-
-This also is NOT one of mine but I've cleaned it up a bit as it wasn't displaying correctly. I needed it for a pi cluster and as it's quite good I didn't reinvent the wheel here.
-
-
-.image
-image::./openscad/piZero/RPi_zero_mount.png[]
-
-.Openscad source
-----
-include::./piZero/RPi_zero_mount.scad[]
-----
-
-
-==== laserMount - 3D Object
-
-
-
-.image
-image::./openscad/piZero/laserMount.png[]
-
-.Openscad source
-----
-include::./piZero/laserMount.scad[]
-----
-
-
-==== piZeroCluster-power - 3D Object
-
-
-
-.image
-image::./openscad/piZero/piZeroCluster-power.png[]
-
-.Openscad source
-----
-include::./piZero/piZeroCluster-power.scad[]
-----
-
-
-==== upsmountpluscam - 3D Object
-
-
-
-.image
-image::./openscad/piZero/upsmountpluscam.png[]
-
-.Openscad source
-----
-include::./piZero/upsmountpluscam.scad[]
-----
-
-
-=== projector - Project
-
-
-
-
-==== Control-Electronics - 3D Object
+=== Control-Electronics - 3D Object
 
 This is for a motorized projector screen (3m wide).
 
@@ -1259,7 +1384,7 @@ This is for a motorized projector screen (3m wide).
 * and have a few other niggling cosmetic issues that would make a designer get sick in a bucket
 * Are in general just shy of rip and replace by a hair's width
 
-The screen is on an axle that is rotated by the motor. 
+The screen is on an axle that is rotated by the motor.
 The axle also rotates a lead screw that moves a plastic card left or right.
 The card depresses either a left or right micro switch that cuts power for that direction.
 Both end stops can be adjusted individually.
@@ -1271,7 +1396,7 @@ The period of time is greater than the time to travel the distance between the e
 ** Auto/OFF/Manual
 ** Up/stop/down (when set to manual)
 * An ESP32 with wifi and two relays
-** One for controls power (NO/NC) that sequentially connects to the other 
+** One for controls power (NO/NC) that sequentially connects to the other
 *** That turns the motor left or right (NO/NC)
 * optionally a status neo pixel for when in wifi mode (will bother)
 * optionally a mini Oled (might not bother)
@@ -1286,15 +1411,20 @@ The fittings are to be moved to the final housing when I have the proper measure
 I have a further motor (with an offset axle) that I accidentally ordered that may also be put to use to raise and lower the projector.
 
 .image
-image::./openscad/projector/Control-Electronics.png[]
+image::house-projector-control/Control-Electronics.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
-include::./projector/Control-Electronics.scad[]
+include::./house-projector-control/Control-Electronics.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-projector-control/Control-Electronics.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== lid - 3D Object
+=== lid - 3D Object
 
 
 The original lid replacement I printed was needed to hold the existing blasted thing together at all.
@@ -1310,72 +1440,499 @@ The electronics do NOT know the state of the screen.
 Maybe adding a current sense probe or two might help there.... or not worth the trouble.
 
 .image
-image::./openscad/projector/lid.png[]
+image::house-projector-control/lid.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
-include::./projector/lid.scad[]
+include::./house-projector-control/lid.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-projector-control/lid.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== rack - Project
+== house-reolink-plate - Project
 
 
 
 
-==== example-rack - 3D Object
+=== doorbell-mount - 3D Object
 
-This is an openscad library and some examples used to display racks.
+Created to mount a reolink doorbell and make it more recognizable.
 
 .image
-image::./openscad/rack/example-rack.png[]
+image::house-reolink-plate/doorbell-mount.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
-include::./rack/example-rack.scad[]
+include::./house-reolink-plate/doorbell-mount.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-reolink-plate/doorbell-mount.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== include-Modules-v1 - 3D Object
-
-
-
-.image
-image::./openscad/rack/include-Modules-v1.png[]
-
-.Openscad source
-----
-include::./rack/include-Modules-v1.scad[]
-----
-
-
-==== include-Settings-rack-42RU-twin-80x120x200 - 3D Object
+== house-shutterholders - Project
 
 
 
-.image
-image::./openscad/rack/include-Settings-rack-42RU-twin-80x120x200.png[]
 
-.Openscad source
-----
-include::./rack/include-Settings-rack-42RU-twin-80x120x200.scad[]
-----
-
-
-==== logo-VSR - 3D Object
+=== shutterholder - 3D Object
 
 
 
 .image
-image::./openscad/rack/logo-VSR.png[]
+image::house-shutterholders/shutterholder.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
-include::./rack/logo-VSR.scad[]
+include::./house-shutterholders/shutterholder.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./house-shutterholders/shutterholder.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== rePhone - Project
+== knob - Project
+
+
+
+
+=== knob - 3D Object
+
+
+
+.image
+image::knob/knob.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./knob/knob.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./knob/knob.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== laserRig - Project
+
+
+
+
+=== cardholder - 3D Object
+
+
+
+.image
+image::laserRig/cardholder.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./laserRig/cardholder.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./laserRig/cardholder.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== laserMount - 3D Object
+
+
+
+.image
+image::laserRig/laserMount.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./laserRig/laserMount.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./laserRig/laserMount.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== upsmountpluscam - 3D Object
+
+
+
+.image
+image::laserRig/upsmountpluscam.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./laserRig/upsmountpluscam.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./laserRig/upsmountpluscam.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== magsafe - Project
+
+
+
+
+=== magsafeMagnetRing - 3D Object
+
+
+
+.image
+image::magsafe/magsafeMagnetRing.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./magsafe/magsafeMagnetRing.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./magsafe/magsafeMagnetRing.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== micro-esp8266 - Project
+
+
+
+
+=== led-tester - 3D Object
+
+
+
+.image
+image::micro-esp8266/led-tester.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./micro-esp8266/led-tester.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./micro-esp8266/led-tester.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== micro-led-Casing - Project
+
+
+
+
+=== CasingLED - 3D Object
+
+
+
+.image
+image::micro-led-Casing/CasingLED.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./micro-led-Casing/CasingLED.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./micro-led-Casing/CasingLED.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== ledClip - 3D Object
+
+
+
+.image
+image::micro-led-Casing/ledClip.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./micro-led-Casing/ledClip.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./micro-led-Casing/ledClip.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== midleton - Project
+
+
+
+
+=== internal-volume - 3D Object
+
+the internal Volume of a presentation box to test ideas on.
+
+.image
+image::midleton/internal-volume.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./midleton/internal-volume.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./midleton/internal-volume.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== midletoninset - 3D Object
+
+
+
+.image
+image::midleton/midletoninset.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./midleton/midletoninset.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./midleton/midletoninset.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== test - 3D Object
+
+
+
+.image
+image::midleton/test.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./midleton/test.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./midleton/test.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== odroid-case - Project
+
+
+
+
+=== container - Library
+
+
+This is the Library for the case.
+I sourced the methods out so as to be able to re-use them better.
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./odroid-case/Library-container.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./odroid-case/Library-container.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== case - 3D Object
+
+A case for an odroid handgeld console and accessories.
+
+The edges are rounded and there are cutouts for the parts that protrude from the console.
+
+.image
+image::odroid-case/case.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./odroid-case/case.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./odroid-case/case.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== openai - Project
+
+I decided to have a go to see where openAI's chatGPT has its limits.
+And it does have limits.
+It's intersting to see that while it seems to know what an object might consist of it has a very hard time making the onject in any way accurate.
+In any case it's Interesting.
+
+
+=== esp8266case-chatgpt - 3D Object
+
+This one is also interesting in that it does some difference etc but it's really not a model of a case.
+It looks like it get's the basic premise of subtracting one thing from another etc.
+On the other hand it doesn't seem to have a clue about dimensions.
+Either way an interesting experimt which shows up the limitations of GPT models.
+
+.image
+image::openai/esp8266case-chatgpt.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./openai/esp8266case-chatgpt.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./openai/esp8266case-chatgpt.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== solar-generator-chatgpt - 3D Object
+
+This is also an interesting experiment.
+I asked chatGPT to make a solar generator openscad model and this came out.
+On the other hand it seems to be good at figuring out what should be part of a solar generator.
+I'll have to take closer look of what it did here and how hard it is to fix it.
+This could be promising in total but right now it more or less seems to have hit a brick wall that seems to relate to dimensions etc.
+In other words it's good at creating a structure but not so good at understanding the physics of what it made.
+
+.image
+image::openai/solar-generator-chatgpt.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./openai/solar-generator-chatgpt.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./openai/solar-generator-chatgpt.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== teacup-chatgpt - 3D Object
+
+What chatGPT thinks a teacup could look like in openscad.
+It's interesting to see that it's sructured and syntacticly more or less correct but is also not a tea cup.
+
+.image
+image::openai/teacup-chatgpt.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./openai/teacup-chatgpt.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./openai/teacup-chatgpt.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== printer-stuff - Project
+
+
+
+
+=== AluminumExtrusionProfile - 3D Object
+
+
+
+.image
+image::printer-stuff/AluminumExtrusionProfile.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./printer-stuff/AluminumExtrusionProfile.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./printer-stuff/AluminumExtrusionProfile.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== AluminumExtrusionProfile - Library
+
+
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./printer-stuff/Library-AluminumExtrusionProfile.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./printer-stuff/Library-AluminumExtrusionProfile.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== bcn3d-cam-mount - 3D Object
+
+
+
+.image
+image::printer-stuff/bcn3d-cam-mount.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./printer-stuff/bcn3d-cam-mount.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./printer-stuff/bcn3d-cam-mount.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== ender3-led-mount - 3D Object
+
+
+
+.image
+image::printer-stuff/ender3-led-mount.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./printer-stuff/ender3-led-mount.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./printer-stuff/ender3-led-mount.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+=== spool - 3D Object
+
+
+
+.image
+image::printer-stuff/spool.png[]
+
+ifdef::book-flag[]
+.Openscad source
+----
+include::./printer-stuff/spool.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./printer-stuff/spool.scad++[OpenSCAD source]
+endif::book-flag[]
+
+
+== rePhone - Project
 
 
 * rephone components and case design
@@ -1384,198 +1941,172 @@ include::./rack/logo-VSR.scad[]
 * Reference material only for now
 
 
-==== RePhone_ALL - 3D Object
+=== RePhone_ALL - 3D Object
 
 
 
 .image
-image::./openscad/rePhone/RePhone_ALL.png[]
+image::rePhone/RePhone_ALL.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./rePhone/RePhone_ALL.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./rePhone/RePhone_ALL.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== RePhone_handset - 3D Object
+=== RePhone_handset - 3D Object
 
 
 
 .image
-image::./openscad/rePhone/RePhone_handset.png[]
+image::rePhone/RePhone_handset.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./rePhone/RePhone_handset.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./rePhone/RePhone_handset.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== xadow - 3D Object
+=== xadow - 3D Object
 
 
 
 .image
-image::./openscad/rePhone/xadow.png[]
+image::rePhone/xadow.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./rePhone/xadow.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./rePhone/xadow.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== reolink - Project
-
-
-
-
-==== doorbell-mount - 3D Object
-
-Created to mount a reolink doorbell and make it more recognizable.
-
-.image
-image::./openscad/reolink/doorbell-mount.png[]
-
-.Openscad source
-----
-include::./reolink/doorbell-mount.scad[]
-----
-
-
-=== schuko - Project
+== schuko - Project
 
 
 
 
-==== plug2 - 3D Object
+=== plug2 - 3D Object
 
 
 
 .image
-image::./openscad/schuko/plug2.png[]
+image::schuko/plug2.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./schuko/plug2.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./schuko/plug2.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== schuko-plug - 3D Object
+=== schuko-plug - 3D Object
 
 
 
 .image
-image::./openscad/schuko/schuko-plug.png[]
+image::schuko/schuko-plug.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./schuko/schuko-plug.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./schuko/schuko-plug.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-==== schuko - 3D Object
+=== schuko - 3D Object
 
 
 
 .image
-image::./openscad/schuko/schuko.png[]
+image::schuko/schuko.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./schuko/schuko.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./schuko/schuko.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== shutterholders - Project
-
-
-
-
-==== shutterholder - 3D Object
-
-
-
-.image
-image::./openscad/shutterholders/shutterholder.png[]
-
-.Openscad source
-----
-include::./shutterholders/shutterholder.scad[]
-----
-
-
-=== spool-holder - Project
+== shutterholders - Project
 
 
 
 
-==== AluminumExtrusionProfile - Library
+== tesa - Project
 
 
 
-.Openscad source
-----
-include::./spool-holder/Library-AluminumExtrusionProfile.scad[]
-----
 
-
-==== ender3-led-mount - 3D Object
+=== tesa - 3D Object
 
 
 
 .image
-image::./openscad/spool-holder/ender3-led-mount.png[]
+image::tesa/tesa.png[]
 
-.Openscad source
-----
-include::./spool-holder/ender3-led-mount.scad[]
-----
-
-
-==== spool - 3D Object
-
-
-
-.image
-image::./openscad/spool-holder/spool.png[]
-
-.Openscad source
-----
-include::./spool-holder/spool.scad[]
-----
-
-
-=== tesa - Project
-
-
-
-
-==== tesa - 3D Object
-
-
-
-.image
-image::./openscad/tesa/tesa.png[]
-
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./tesa/tesa.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./tesa/tesa.scad++[OpenSCAD source]
+endif::book-flag[]
 
 
-=== thumb-screw - Project
+== thumb-screw - Project
 
 
 
 
-==== Knurl - 3D Object
+=== Knurl - 3D Object
 
 
 
 .image
-image::./openscad/thumb-screw/Knurl.png[]
+image::thumb-screw/Knurl.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./thumb-screw/Knurl.scad[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./thumb-screw/Knurl.scad++[OpenSCAD source]
+endif::book-flag[]
 
+ifdef::book-flag[]
+:localdir: {openscad-parent-localdir}
+:imagesdir: {openscad-parent-imagesdir}
+:!openscad-parent-localdir:
+:!openscad-parent-imagesdir:
+endif::book-flag[]

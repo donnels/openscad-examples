@@ -8,6 +8,7 @@
 :GH-org: donnels
 :GH-repo: openscad-examples
 :repo-file: README
+:book-flag:
 //
 // URLs
 :GH-url: https://github.com
@@ -28,7 +29,9 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 endif::[]
+ifndef::env-github[]
 include::includes/asciidoc-format-header.adoc[]
+endif::env-github[]
 
 ifdef::env-github[toc::[]]
 
@@ -57,21 +60,43 @@ endif::env-github[]
 
 Experimental repo for building openscad files into different outputs.
 This is still work in progress but can already build a png and stl of each scad file in the opescad directories.
-See the online or pdf versions for the images as the readme is realy only the source and right now is not WYSIWYG!
-
 == Output
 
-include::./openscad/index.adoc[]
+Browse the link:openscad/index.adoc[model catalog with previews and source links] directly on GitHub, or use the online HTML/PDF book.
+
+ifndef::env-github[]
+include::./openscad/index.adoc[leveloffset=+1]
+endif::env-github[]
+
+== Generated files and maintenance
+
+SCAD files are the sources of truth. Matching PNG/STL files are generated outputs;
+some other STLs are imported assets or manually prepared print variants.
+Do not delete an STL just because it has no matching SCAD file.
+
+Run `bash scripts/audit-stls.sh > docs/stl-audit.adoc` to refresh the
+link:docs/stl-audit.adoc[STL tidy-up checklist]. The workflow also refreshes this
+report and flags candidates in its annotations; it never deletes audit candidates.
+Duplicate checks compare file bytes (SHA-256), not geometric equivalence.
+
+The root document owns `book-flag`. The generated catalog selects book-relative
+or standalone image paths and restores the parent's path attributes afterward.
+GitHub does not expand local includes, so use the catalog link above when browsing there.
+
+Run `bash tests/run.sh` for the focused generation/workflow regression checks.
+Changes to a SCAD file or an asset rebuild its whole project so dependent models
+are refreshed too. `Library-*.scad` files remain available to dependent models
+but are not rendered as standalone meshes.
+Only main-branch push/manual runs publish generated changes; PR and tag runs validate.
+Publication fails rather than rebasing stale generated output onto a newer main.
 
 [appendix]
 == To do
 
-Right now the github source is not perfect as the readme does not display the images when viewed in github.
-
-* [ ] Add a readme in the directories or fix asciidoc to deal with asciidoc not showing in github
+* [x] Make the generated catalog browsable on GitHub and in the book
 * [ ] Split the build scruipts to handle scad/plantuml/asciidoc in separate steps depending on changes
 ** [x] The scad build already ony builds scad files that exist and is fed by find
-*** [ ] Feed with a list of changed scad files instead of the more simple find
+*** [x] Feed with changed projects, including their dependent models
 * [ ] Add further process steps for the images like meshlabserver to do furhter processing:
 ** Stuff (glass rendering, wireframe, mesh magic, stats, etc.)
 * [x] Need to add subdirectories to pool projects together

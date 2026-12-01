@@ -6,18 +6,31 @@ on:
   push:
     paths:
       - 'openscad/**'
+      - 'includes/**'
       - '**.adoc'
       - '**.asciidoc'
       - '.force-rebuild'
       - '.github/workflows/adoc.yml'
+      - 'scripts/**'
+      - 'tests/**'
     branches: [ "main" ]
     tags: [ 'v*.*.*' ]
   pull_request:
     branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: generated-outputs-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
       container_asciidoc: ghcr.io/donnels/asciidoc:main
       container_openscad: ghcr.io/donnels/openscad:main
@@ -26,6 +39,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+
+      - name: Test generation and workflow behavior
+        run: bash tests/run.sh
 
       - name: Pull the containers required to build
         run: |
@@ -41,9 +57,11 @@ jobs:
           PUSH_HEAD_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
+          work_dir="$(mktemp -d)"
+          trap 'rm -rf -- "$work_dir"' EXIT
 
           if [[ "$EVENT_NAME" == "pull_request" ]]; then
-            base="$PR_BASE_SHA"
+            base="$(git merge-base "$PR_BASE_SHA" "$PR_HEAD_SHA")"
             head="$PR_HEAD_SHA"
           else
             base="$BEFORE_SHA"
@@ -57,9 +75,9 @@ jobs:
             find openscad -type f -name '*.scad' -print0 |
               while IFS= read -r -d '' model; do
                 printf '%s\0' "${model#openscad/}"
-              done > /tmp/models-to-build
-            : > /tmp/projects-to-build
-            : > /tmp/models-to-delete
+              done > "$work_dir/models-to-build"
+            : > "$work_dir/projects-to-build"
+            : > "$work_dir/models-to-delete"
             rm .force-rebuild
           # A first push has an all-zero "before" SHA. In that case, build
           # everything once because there is no prior tree to compare.
@@ -68,14 +86,14 @@ jobs:
             find openscad -type f -name '*.scad' -print0 |
               while IFS= read -r -d '' model; do
                 printf '%s\0' "${model#openscad/}"
-              done > /tmp/models-to-build
-            : > /tmp/projects-to-build
-            : > /tmp/models-to-delete
+              done > "$work_dir/models-to-build"
+            : > "$work_dir/projects-to-build"
+            : > "$work_dir/models-to-delete"
           else
-            git diff --no-renames --name-only -z "$base" "$head" -- openscad/ > /tmp/changed-paths
-            : > /tmp/models-to-build
-            : > /tmp/projects-to-build
-            : > /tmp/models-to-delete
+            git diff --no-renames --name-only -z "$base" "$head" -- openscad/ > "$work_dir/changed-paths"
+            : > "$work_dir/models-to-build"
+            : > "$work_dir/projects-to-build"
+            : > "$work_dir/models-to-delete"
 
             while IFS= read -r -d '' path; do
               relative="${path#openscad/}"
@@ -86,28 +104,27 @@ jobs:
               fi
 
               if [[ ! -e "$path" && "$path" == *.scad ]]; then
-                printf '%s\0' "$path" >> /tmp/models-to-delete
-                continue
+                printf '%s\0' "$path" >> "$work_dir/models-to-delete"
               fi
 
-              if [[ "$path" == *.scad ]]; then
-                printf '%s\0' "$relative" >> /tmp/models-to-build
-              elif [[ "$project" != "." ]]; then
-                # A non-SCAD source/asset change affects its containing
-                # project, so rebuild every model in that project.
-                printf '%s\0' "$project" >> /tmp/projects-to-build
+              if [[ "$project" != "." ]]; then
+                # Includes and imported assets affect other models in the
+                # project, including when a source is changed or deleted.
+                printf '%s\0' "$project" >> "$work_dir/projects-to-build"
+              elif [[ -f "$path" && "$path" == *.scad ]]; then
+                printf '%s\0' "$relative" >> "$work_dir/models-to-build"
               fi
-            done < /tmp/changed-paths
+            done < "$work_dir/changed-paths"
           fi
 
           # Remove generated files belonging to deleted models.
           while IFS= read -r -d '' deleted; do
             rm -f "${deleted%.scad}.png" "${deleted%.scad}.stl"
-          done < /tmp/models-to-delete
+          done < "$work_dir/models-to-delete"
 
           # De-duplicate project directories.
-          if [[ -s /tmp/projects-to-build ]]; then
-            sort -zu /tmp/projects-to-build -o /tmp/projects-to-build
+          if [[ -s "$work_dir/projects-to-build" ]]; then
+            sort -zu "$work_dir/projects-to-build" -o "$work_dir/projects-to-build"
           fi
 
           cd openscad
@@ -122,15 +139,15 @@ jobs:
               echo "Skipping removed project directory: $project"
               continue
             fi
-            find "$project" -type f -name '*.scad' -print0 >> /tmp/models-to-build
-          done < /tmp/projects-to-build
+            find "$project" -type f -name '*.scad' -print0 >> "$work_dir/models-to-build"
+          done < "$work_dir/projects-to-build"
 
-          if [[ -s /tmp/models-to-build ]]; then
-            sort -zu /tmp/models-to-build -o /tmp/models-to-build
+          if [[ -s "$work_dir/models-to-build" ]]; then
+            sort -zu "$work_dir/models-to-build" -o "$work_dir/models-to-build"
           fi
 
           # Pull the geometry tool only when at least one model needs building.
-          if [[ -s /tmp/models-to-build ]]; then
+          if [[ -s "$work_dir/models-to-build" ]]; then
             docker pull "$container_openscad"
           fi
 
@@ -141,6 +158,11 @@ jobs:
             model_dir="$(dirname "$relative")"
             model_file="$(basename "$relative")"
             model_name="${model_file%.scad}"
+
+            if [[ "$model_file" == Library-* ]]; then
+              echo "Skipping standalone library: $relative"
+              continue
+            fi
 
             echo "Building $relative"
             docker run --rm \
@@ -153,9 +175,9 @@ jobs:
               --volume "$PWD/$model_dir:/data" \
               "$container_openscad" \
               openscad -o "/data/$model_name.stl" "/data/$model_file"
-          done < /tmp/models-to-build
+          done < "$work_dir/models-to-build"
 
-          if [[ ! -s /tmp/models-to-build && ! -s /tmp/models-to-delete ]]; then
+          if [[ ! -s "$work_dir/models-to-build" && ! -s "$work_dir/models-to-delete" ]]; then
             echo "No OpenSCAD project or model changes; skipping geometry builds."
           fi
 
@@ -163,28 +185,30 @@ jobs:
           # and deletions even when no model needed recompilation.
           . ./indexer.sh
 
+      - name: Audit STL tidy-up candidates
+        run: bash scripts/audit-stls.sh > docs/stl-audit.adoc
+
       - name: Validate generated OpenSCAD references
         shell: bash
         run: |
           set -euo pipefail
 
-          # SCAD includes are relative to openscad/index.adoc, while image
-          # targets are relative to the root README that includes the index.
+          # Includes are index-relative. Both image contexts resolve to the
+          # same files: root + ./openscad/ in the book, index + ./ standalone.
           while IFS= read -r directive; do
+            if [[ "$directive" != include::* && "$directive" != image::* ]]; then
+              continue
+            fi
             reference="${directive#*::}"
             reference="${reference%%\[*}"
 
-            if [[ "$directive" == include::* ]]; then
-              target="openscad/$reference"
-            else
-              target="$reference"
-            fi
+            target="openscad/$reference"
 
             if [[ ! -f "$target" ]]; then
               echo "::error::Missing generated OpenSCAD reference: $target"
               exit 1
             fi
-          done < <(grep -E '^(include|image)::' openscad/index.adoc || true)
+          done < openscad/index.adoc
 
       - name: Make the PDFs and HTMLs
         run: |
@@ -194,9 +218,12 @@ jobs:
             asciidoctor-pdf --failure-level WARN -D /documents/docs *.asciidoc
           docker run --rm -v "$PWD":/documents/ "$container_asciidoc" \
             asciidoctor --failure-level WARN -D /documents/docs *.asciidoc
+          docker run --rm -v "$PWD":/documents/ "$container_asciidoc" \
+            asciidoctor --failure-level WARN -a env-github -a data-uri -o /tmp/index-standalone.html openscad/index.adoc
 
       - name: Check for modified files
         id: git-check
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
         run: |
           if [[ -n "$(git status --porcelain)" ]]; then
             echo "modified=true" >> "$GITHUB_OUTPUT"
@@ -205,10 +232,19 @@ jobs:
           fi
 
       - name: Update changes in GitHub repository
-        if: steps.git-check.outputs.modified == 'true'
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main' && steps.git-check.outputs.modified == 'true'
         run: |
+          set -euo pipefail
+          # Never rebase/cherry-pick generated assets onto a newer source tree.
+          # A regular push also rejects a race after this explicit check.
+          remote_head="$(git ls-remote origin refs/heads/main | cut -f1)"
+          if [[ "$remote_head" != "$GITHUB_SHA" ]]; then
+            echo "::error::main changed during generation; run the workflow on the latest main instead."
+            exit 1
+          fi
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add .
-          git commit -m '[automated commit] update generated OpenSCAD and documentation outputs [skip ci]'
-          git push
+          git commit -m '[automated commit] update generated OpenSCAD and documentation outputs [skip ci]' \
+            -m 'Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>'
+          git push origin HEAD:refs/heads/main

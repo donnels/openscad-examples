@@ -1,11 +1,27 @@
 #!/usr/bin/env bash
 # Create an AsciiDoc index of the OpenSCAD projects, models, and previews.
-# This script is sourced by the GitHub Actions build, so do not change the
-# caller's working directory when it finishes.
+# A subshell preserves the caller's directory and shell options when sourced.
 
+(
 set -euo pipefail
+export LC_ALL=C
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 
-rm -f index.adoc
+cat > index.adoc <<'_EOF_'
+ifndef::book-flag[]
+= OpenSCAD model catalog
+:toc:
+:localdir: ./
+endif::book-flag[]
+
+ifdef::book-flag[]
+:openscad-parent-localdir: {localdir}
+:openscad-parent-imagesdir: {imagesdir}
+:localdir: ./openscad/
+endif::book-flag[]
+:imagesdir: {localdir}
+
+_EOF_
 
 # A project directory may contain documentation/assets but no SCAD models.
 # nullglob makes an empty directory glob expand to zero entries rather than
@@ -20,12 +36,12 @@ for project_dir in */; do
 
     dir_description=""
     if [[ -f description.txt ]]; then
-        dir_description="$(cat description.txt)"
+        dir_description="$(sed 's/[[:space:]]*$//' description.txt)"
     fi
 
     cat >>../index.adoc <<_EOF_
 
-=== $directory - Project
+== $directory - Project
 
 $dir_description
 
@@ -40,36 +56,46 @@ _EOF_
 
         description=""
         if [[ -f "${short}.txt" ]]; then
-            description="$(cat "${short}.txt")"
+            description="$(sed 's/[[:space:]]*$//' "${short}.txt")"
         fi
 
         if [[ "$short" == Library-* ]]; then
             cat >>../index.adoc <<_EOF_
 
-==== ${short#Library-} - Library
+=== ${short#Library-} - Library
 
 $description
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./${directory}/${file}[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./${directory}/${file}++[OpenSCAD source]
+endif::book-flag[]
 
 _EOF_
         else
             cat >>../index.adoc <<_EOF_
 
-==== $short - 3D Object
+=== $short - 3D Object
 
 $description
 
 .image
-image::./openscad/${directory}/${short}.png[]
+image::${directory}/${short}.png[]
 
+ifdef::book-flag[]
 .Openscad source
 ----
 include::./${directory}/${file}[]
 ----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./${directory}/${file}++[OpenSCAD source]
+endif::book-flag[]
 
 _EOF_
         fi
@@ -77,3 +103,13 @@ _EOF_
 
     cd ..
 done
+
+cat >> index.adoc <<'_EOF_'
+ifdef::book-flag[]
+:localdir: {openscad-parent-localdir}
+:imagesdir: {openscad-parent-imagesdir}
+:!openscad-parent-localdir:
+:!openscad-parent-imagesdir:
+endif::book-flag[]
+_EOF_
+)
