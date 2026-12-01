@@ -2,7 +2,7 @@
 //DOC Formatiing and style
 :title-page:
 :toc: right
-:!sectnums:
+:sectnums:
 :sectnumlevels: 5
 :toclevels: 5
 :data-uri:
@@ -11,6 +11,7 @@
 :icons: font
 :listing-caption: Listing
 :source-highlighter: rouge
+:rouge-style: openscad
 //
 //PATHS
 :localdir: ./

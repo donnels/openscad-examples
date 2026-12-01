@@ -23,6 +23,13 @@ endif::book-flag[]
 
 _EOF_
 
+cat > sources.adoc <<'_EOF_'
+ifndef::book-flag[]
+= OpenSCAD source
+endif::book-flag[]
+
+_EOF_
+
 # A project directory may contain documentation/assets but no SCAD models.
 # nullglob makes an empty directory glob expand to zero entries rather than
 # the literal pattern.
@@ -34,12 +41,25 @@ for project_dir in */; do
     cd "$project_dir"
     directory="${project_dir%/}"
 
+    cat >>../sources.adoc <<_EOF_
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
+
+== $directory - Project
+
+_EOF_
+
     dir_description=""
     if [[ -f description.txt ]]; then
         dir_description="$(sed 's/[[:space:]]*$//' description.txt)"
     fi
 
     cat >>../index.adoc <<_EOF_
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == $directory - Project
 
@@ -59,46 +79,80 @@ _EOF_
             description="$(sed 's/[[:space:]]*$//' "${short}.txt")"
         fi
 
+        model_id="$(printf '%s' "$directory/$file" | sha256sum)"
+        model_id="model-${model_id:0:16}"
+
+        cat >>../index.adoc <<'_EOF_'
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+_EOF_
+
         if [[ "$short" == Library-* ]]; then
             cat >>../index.adoc <<_EOF_
 
+[[${model_id}]]
 === ${short#Library-} - Library
 
-$description
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
-ifdef::book-flag[]
-.Openscad source
-----
-include::./${directory}/${file}[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./${directory}/${file}++[OpenSCAD source]
-endif::book-flag[]
+$description
 
 _EOF_
         else
             cat >>../index.adoc <<_EOF_
 
+[[${model_id}]]
 === $short - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 $description
 
 .image
 image::${directory}/${short}.png[]
 
+_EOF_
+        fi
+
+        cat >>../index.adoc <<_EOF_
 ifdef::book-flag[]
-.Openscad source
-----
-include::./${directory}/${file}[]
-----
+xref:${model_id}-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./${directory}/${file}++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
 _EOF_
-        fi
+
+        cat >>../sources.adoc <<_EOF_
+[[${model_id}-source]]
+=== $short
+
+ifdef::book-flag[]
+xref:${model_id}[Back to model]
+
+[source,openscad]
+----
+include::./${directory}/${file}[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#${model_id}++[Back to model] |
+link:++./${directory}/${file}++[OpenSCAD source]
+endif::book-flag[]
+
+_EOF_
     done
 
     cd ..

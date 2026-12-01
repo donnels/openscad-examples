@@ -12,12 +12,25 @@ endif::book-flag[]
 :imagesdir: {localdir}
 
 
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
+
 == Amplifier - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-d1aa000ff29110c6]]
 === VacuumPCBbase - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 The base for the PCB to sit on in the Box.
 It's needed to raise the PCB so that the Tubes are on (better) display out of the top of the lid.
@@ -26,17 +39,27 @@ It's needed to raise the PCB so that the Tubes are on (better) display out of th
 image::Amplifier/VacuumPCBbase.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Amplifier/VacuumPCBbase.scad[]
-----
+xref:model-d1aa000ff29110c6-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Amplifier/VacuumPCBbase.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-257c34b894fe97d0]]
 === VacuumPreAmplifierBase - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 housing a retro vacuum tube china preamp.
@@ -47,17 +70,27 @@ I've created an openscad model of the Box based on some measurments with a calli
 image::Amplifier/VacuumPreAmplifierBase.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Amplifier/VacuumPreAmplifierBase.scad[]
-----
+xref:model-257c34b894fe97d0-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Amplifier/VacuumPreAmplifierBase.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-9f9741068b5e95bf]]
 === berlinbutton - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 Slicing this with cura doesn't generate supports.
 And I tried hard.
@@ -70,17 +103,27 @@ There is a 2-3 layer hang. not good!
 image::Amplifier/berlinbutton.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Amplifier/berlinbutton.scad[]
-----
+xref:model-9f9741068b5e95bf-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Amplifier/berlinbutton.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-4844c17005809027]]
 === vacuumRadioCase - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 Mount for the separte Vacuum tube radio kit mounted into a bamboo case.
 This is for the replacement lid with markings and mounting holes for the switches etc.
@@ -89,22 +132,36 @@ This is for the replacement lid with markings and mounting holes for the switche
 image::Amplifier/vacuumRadioCase.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Amplifier/vacuumRadioCase.scad[]
-----
+xref:model-4844c17005809027-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Amplifier/vacuumRadioCase.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == Models-and-toys - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-9cc030e2735af347]]
 === Axle - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 required a screw and didn't have one.
 
@@ -112,17 +169,27 @@ required a screw and didn't have one.
 image::Models-and-toys/Axle.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/Axle.scad[]
-----
+xref:model-9cc030e2735af347-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/Axle.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-5d96786e3047de95]]
 === bierbank - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -130,17 +197,27 @@ endif::book-flag[]
 image::Models-and-toys/bierbank.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/bierbank.scad[]
-----
+xref:model-5d96786e3047de95-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/bierbank.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-f3f00c3db6c02dff]]
 === blade - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -148,17 +225,27 @@ endif::book-flag[]
 image::Models-and-toys/blade.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/blade.scad[]
-----
+xref:model-f3f00c3db6c02dff-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/blade.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-81306ea3fc75a31d]]
 === crossguard - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This is for a plastic play "Katana" sword to make it more like a "One Piece" "Gryphon" sword.
 The tiff files are the original sword cross guard from both sides so as to extrude the mounting holes for the handle and the sword.
@@ -171,17 +258,27 @@ Then in openscad to subtract te shapes from the crossguard and to send it off to
 image::Models-and-toys/crossguard.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/crossguard.scad[]
-----
+xref:model-81306ea3fc75a31d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/crossguard.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-188ac699073be8d7]]
 === hilt - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -189,17 +286,27 @@ endif::book-flag[]
 image::Models-and-toys/hilt.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/hilt.scad[]
-----
+xref:model-188ac699073be8d7-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/hilt.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-c5c2e5695eea119d]]
 === koord-rund - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -207,17 +314,27 @@ endif::book-flag[]
 image::Models-and-toys/koord-rund.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/koord-rund.scad[]
-----
+xref:model-c5c2e5695eea119d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/koord-rund.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-a089eca038f92d8d]]
 === koordinaten - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -225,17 +342,27 @@ endif::book-flag[]
 image::Models-and-toys/koordinaten.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/koordinaten.scad[]
-----
+xref:model-a089eca038f92d8d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/koordinaten.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-34839084719b8eeb]]
 === mini-link-sword-stand - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -243,17 +370,27 @@ endif::book-flag[]
 image::Models-and-toys/mini-link-sword-stand.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/mini-link-sword-stand.scad[]
-----
+xref:model-34839084719b8eeb-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/mini-link-sword-stand.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-48e4cb4ca2d9979b]]
 === mountingplateaircraftmotor - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -261,17 +398,27 @@ endif::book-flag[]
 image::Models-and-toys/mountingplateaircraftmotor.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/mountingplateaircraftmotor.scad[]
-----
+xref:model-48e4cb4ca2d9979b-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/mountingplateaircraftmotor.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-750a2148b310c38f]]
 === photometer - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -279,17 +426,27 @@ endif::book-flag[]
 image::Models-and-toys/photometer.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/photometer.scad[]
-----
+xref:model-750a2148b310c38f-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/photometer.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-86a4aad684de535a]]
 === steeringaxle - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -297,22 +454,36 @@ endif::book-flag[]
 image::Models-and-toys/steeringaxle.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Models-and-toys/steeringaxle.scad[]
-----
+xref:model-86a4aad684de535a-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Models-and-toys/steeringaxle.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == Network - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-6d909432fe4d6995]]
 === test - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -320,27 +491,36 @@ endif::book-flag[]
 image::Network/test.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Network/test.scad[]
-----
+xref:model-6d909432fe4d6995-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Network/test.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
-== RollHolder - Project
 
-
-
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == SWD - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-4cc6dc5db59b88ba]]
 === swd-cube - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -348,22 +528,36 @@ endif::book-flag[]
 image::SWD/swd-cube.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./SWD/swd-cube.scad[]
-----
+xref:model-4cc6dc5db59b88ba-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./SWD/swd-cube.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == Test - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-047dd2ed37f17d65]]
 === Test - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 Just a simple example and also used as the logo for this repo.
 
@@ -371,17 +565,27 @@ Just a simple example and also used as the logo for this repo.
 image::Test/Test.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Test/Test.scad[]
-----
+xref:model-047dd2ed37f17d65-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Test/Test.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-267372a738f37727]]
 === Thinkpad_logo - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -389,17 +593,27 @@ endif::book-flag[]
 image::Test/Thinkpad_logo.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Test/Thinkpad_logo.scad[]
-----
+xref:model-267372a738f37727-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Test/Thinkpad_logo.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-a8bd9c55587b058f]]
 === vectorbox-test - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -407,22 +621,36 @@ endif::book-flag[]
 image::Test/vectorbox-test.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Test/vectorbox-test.scad[]
-----
+xref:model-a8bd9c55587b058f-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Test/vectorbox-test.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == ThingsByOthers - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-a4380f9762964c9d]]
 === SQ11-15 - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -430,17 +658,27 @@ endif::book-flag[]
 image::ThingsByOthers/SQ11-15.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./ThingsByOthers/SQ11-15.scad[]
-----
+xref:model-a4380f9762964c9d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./ThingsByOthers/SQ11-15.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-9072f82c99b55862]]
 === Terrain - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -448,17 +686,27 @@ endif::book-flag[]
 image::ThingsByOthers/Terrain.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./ThingsByOthers/Terrain.scad[]
-----
+xref:model-9072f82c99b55862-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./ThingsByOthers/Terrain.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-cdb62136fcfdac01]]
 === Topology - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -466,17 +714,27 @@ endif::book-flag[]
 image::ThingsByOthers/Topology.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./ThingsByOthers/Topology.scad[]
-----
+xref:model-cdb62136fcfdac01-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./ThingsByOthers/Topology.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-27a77a7829941e54]]
 === notmine1 - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -484,17 +742,27 @@ endif::book-flag[]
 image::ThingsByOthers/notmine1.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./ThingsByOthers/notmine1.scad[]
-----
+xref:model-27a77a7829941e54-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./ThingsByOthers/notmine1.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-59562e5fe5dd09d8]]
 === velcro - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -502,22 +770,36 @@ endif::book-flag[]
 image::ThingsByOthers/velcro.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./ThingsByOthers/velcro.scad[]
-----
+xref:model-59562e5fe5dd09d8-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./ThingsByOthers/velcro.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == VSAGCRD-Logo - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-04418599c061cdb4]]
 === vsagcrd - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -525,22 +807,36 @@ endif::book-flag[]
 image::VSAGCRD-Logo/vsagcrd.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./VSAGCRD-Logo/vsagcrd.scad[]
-----
+xref:model-04418599c061cdb4-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./VSAGCRD-Logo/vsagcrd.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == Vacuum-rig-adapter - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-ccd01c7cc9492b48]]
 === Hose_Adaptor - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 Not one of mine:
@@ -551,22 +847,36 @@ Created by Paul Tibble - 18/7/19
 image::Vacuum-rig-adapter/Hose_Adaptor.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./Vacuum-rig-adapter/Hose_Adaptor.scad[]
-----
+xref:model-ccd01c7cc9492b48-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./Vacuum-rig-adapter/Hose_Adaptor.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == compute-Jetson - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-ce9b4f05dbbbe659]]
 === geekworm - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -574,17 +884,27 @@ endif::book-flag[]
 image::compute-Jetson/geekworm.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-Jetson/geekworm.scad[]
-----
+xref:model-ce9b4f05dbbbe659-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-Jetson/geekworm.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-9fda4b7ca09eb5f1]]
 === power-ring - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -592,22 +912,36 @@ endif::book-flag[]
 image::compute-Jetson/power-ring.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-Jetson/power-ring.scad[]
-----
+xref:model-9fda4b7ca09eb5f1-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-Jetson/power-ring.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == compute-monitor - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-05d9fb30e4d11d3f]]
 === buttonBack - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 Button backing for the monitor.
 
@@ -615,17 +949,27 @@ Button backing for the monitor.
 image::compute-monitor/buttonBack.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-monitor/buttonBack.scad[]
-----
+xref:model-05d9fb30e4d11d3f-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-monitor/buttonBack.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-57a04a8b0aca9b6e]]
 === housing - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -633,17 +977,27 @@ endif::book-flag[]
 image::compute-monitor/housing.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-monitor/housing.scad[]
-----
+xref:model-57a04a8b0aca9b6e-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-monitor/housing.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-80782e0027a67469]]
 === screen_mounting_tabs - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -651,15 +1005,20 @@ endif::book-flag[]
 image::compute-monitor/screen_mounting_tabs.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-monitor/screen_mounting_tabs.scad[]
-----
+xref:model-80782e0027a67469-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-monitor/screen_mounting_tabs.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == compute-piZero - Project
 
@@ -670,8 +1029,17 @@ endif::book-flag[]
 ** A holder for the PSU
 ** some extra stuff
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-c5d4230deef31abf]]
 === RPI_zero_Cluster_mounting_bracket_power - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -679,17 +1047,27 @@ endif::book-flag[]
 image::compute-piZero/RPI_zero_Cluster_mounting_bracket_power.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-piZero/RPI_zero_Cluster_mounting_bracket_power.scad[]
-----
+xref:model-c5d4230deef31abf-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-piZero/RPI_zero_Cluster_mounting_bracket_power.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-e0ae6a138a9251cf]]
 === RPI_zero_Cluster_mounting_bracket_v2 - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -697,17 +1075,27 @@ endif::book-flag[]
 image::compute-piZero/RPI_zero_Cluster_mounting_bracket_v2.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-piZero/RPI_zero_Cluster_mounting_bracket_v2.scad[]
-----
+xref:model-e0ae6a138a9251cf-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-piZero/RPI_zero_Cluster_mounting_bracket_v2.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-a9ef9a515ebaa882]]
 === RPi_zero_mount - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This also is NOT one of mine but I've cleaned it up a bit as it wasn't displaying correctly. I needed it for a pi cluster and as it's quite good I didn't reinvent the wheel here.
 
@@ -715,17 +1103,27 @@ This also is NOT one of mine but I've cleaned it up a bit as it wasn't displayin
 image::compute-piZero/RPi_zero_mount.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-piZero/RPi_zero_mount.scad[]
-----
+xref:model-a9ef9a515ebaa882-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-piZero/RPi_zero_mount.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-bd28fbc21d733ce2]]
 === piZeroCluster-power - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -733,22 +1131,36 @@ endif::book-flag[]
 image::compute-piZero/piZeroCluster-power.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-piZero/piZeroCluster-power.scad[]
-----
+xref:model-bd28fbc21d733ce2-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-piZero/piZeroCluster-power.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == compute-rack - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-878fc354e32749bf]]
 === example-rack - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This is an openscad library and some examples used to display racks.
 
@@ -756,17 +1168,27 @@ This is an openscad library and some examples used to display racks.
 image::compute-rack/example-rack.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-rack/example-rack.scad[]
-----
+xref:model-878fc354e32749bf-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-rack/example-rack.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-eec4306f37ce8a88]]
 === include-Modules-v1 - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -774,17 +1196,27 @@ endif::book-flag[]
 image::compute-rack/include-Modules-v1.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-rack/include-Modules-v1.scad[]
-----
+xref:model-eec4306f37ce8a88-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-rack/include-Modules-v1.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-38d3eac80828ed1b]]
 === include-Settings-rack-42RU-twin-80x120x200 - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -792,17 +1224,27 @@ endif::book-flag[]
 image::compute-rack/include-Settings-rack-42RU-twin-80x120x200.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-rack/include-Settings-rack-42RU-twin-80x120x200.scad[]
-----
+xref:model-38d3eac80828ed1b-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-rack/include-Settings-rack-42RU-twin-80x120x200.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-6a6dc5d1bc208848]]
 === logo-VSR - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -810,22 +1252,36 @@ endif::book-flag[]
 image::compute-rack/logo-VSR.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./compute-rack/logo-VSR.scad[]
-----
+xref:model-6a6dc5d1bc208848-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./compute-rack/logo-VSR.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == cookie-press - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-32f7b1fd572cd304]]
 === star - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 Just a test to see if one can print shapes for a cookie press.
 
@@ -833,22 +1289,36 @@ Just a test to see if one can print shapes for a cookie press.
 image::cookie-press/star.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./cookie-press/star.scad[]
-----
+xref:model-32f7b1fd572cd304-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./cookie-press/star.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == fritzring - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-e8008e7eedc44868]]
 === Freez-ring - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -856,17 +1326,27 @@ endif::book-flag[]
 image::fritzring/Freez-ring.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./fritzring/Freez-ring.scad[]
-----
+xref:model-e8008e7eedc44868-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./fritzring/Freez-ring.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-4b819d523d204296]]
 === fritzcolaadapter - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -874,22 +1354,36 @@ endif::book-flag[]
 image::fritzring/fritzcolaadapter.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./fritzring/fritzcolaadapter.scad[]
-----
+xref:model-4b819d523d204296-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./fritzring/fritzcolaadapter.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == geo-test - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-83c5e9ee97633c33]]
 === geoTest - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This is not one of mine and I just kiked it as a good example.
 I did correct some mistakes in it though.
@@ -898,22 +1392,36 @@ I did correct some mistakes in it though.
 image::geo-test/geoTest.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./geo-test/geoTest.scad[]
-----
+xref:model-83c5e9ee97633c33-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./geo-test/geoTest.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-Ikea-Repair - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-969c217d155eb50c]]
 === IkeaParts - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -921,17 +1429,27 @@ endif::book-flag[]
 image::house-Ikea-Repair/IkeaParts.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Ikea-Repair/IkeaParts.scad[]
-----
+xref:model-969c217d155eb50c-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Ikea-Repair/IkeaParts.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-89b67b2c6ea2a001]]
 === cable-clip - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -939,17 +1457,27 @@ endif::book-flag[]
 image::house-Ikea-Repair/cable-clip.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Ikea-Repair/cable-clip.scad[]
-----
+xref:model-89b67b2c6ea2a001-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Ikea-Repair/cable-clip.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-a0cea645c870e35c]]
 === drill-template.pin-hanger - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -957,17 +1485,27 @@ endif::book-flag[]
 image::house-Ikea-Repair/drill-template.pin-hanger.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Ikea-Repair/drill-template.pin-hanger.scad[]
-----
+xref:model-a0cea645c870e35c-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Ikea-Repair/drill-template.pin-hanger.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-7d0537fd1cb5617e]]
 === ikeabung - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This was a replacement foot for an IKEA shelf.
 
@@ -977,22 +1515,36 @@ The actual foot was screwed in with a bolt on the underside.
 image::house-Ikea-Repair/ikeabung.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Ikea-Repair/ikeabung.scad[]
-----
+xref:model-7d0537fd1cb5617e-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Ikea-Repair/ikeabung.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-Kitchen - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-7f77031f27fbb08b]]
 === KitchenDoorHoleStopper - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1000,17 +1552,27 @@ endif::book-flag[]
 image::house-Kitchen/KitchenDoorHoleStopper.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/KitchenDoorHoleStopper.scad[]
-----
+xref:model-7f77031f27fbb08b-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/KitchenDoorHoleStopper.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-aabf40ba533e4a30]]
 === draft-holder - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1018,17 +1580,27 @@ endif::book-flag[]
 image::house-Kitchen/draft-holder.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/draft-holder.scad[]
-----
+xref:model-aabf40ba533e4a30-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/draft-holder.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-f27ebe8afcba0508]]
 === fridgeDoorInterimHandle - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1036,17 +1608,27 @@ endif::book-flag[]
 image::house-Kitchen/fridgeDoorInterimHandle.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/fridgeDoorInterimHandle.scad[]
-----
+xref:model-f27ebe8afcba0508-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/fridgeDoorInterimHandle.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-52d30a7215295ee7]]
 === hingeAugment - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1054,17 +1636,27 @@ endif::book-flag[]
 image::house-Kitchen/hingeAugment.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/hingeAugment.scad[]
-----
+xref:model-52d30a7215295ee7-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/hingeAugment.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-124eef694bfe9b9b]]
 === microwave-foot - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1072,17 +1664,27 @@ endif::book-flag[]
 image::house-Kitchen/microwave-foot.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/microwave-foot.scad[]
-----
+xref:model-124eef694bfe9b9b-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/microwave-foot.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-171eb0784e8ff49f]]
 === plug - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1090,17 +1692,27 @@ endif::book-flag[]
 image::house-Kitchen/plug.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/plug.scad[]
-----
+xref:model-171eb0784e8ff49f-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/plug.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-1a4c209c34deb9ff]]
 === skirtingpatch - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1108,17 +1720,27 @@ endif::book-flag[]
 image::house-Kitchen/skirtingpatch.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/skirtingpatch.scad[]
-----
+xref:model-1a4c209c34deb9ff-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/skirtingpatch.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-d0bb246528e7a15e]]
 === spices - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1126,17 +1748,27 @@ endif::book-flag[]
 image::house-Kitchen/spices.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/spices.scad[]
-----
+xref:model-d0bb246528e7a15e-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/spices.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-7590b01907708bdb]]
 === strikeplate - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1144,17 +1776,27 @@ endif::book-flag[]
 image::house-Kitchen/strikeplate.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/strikeplate.scad[]
-----
+xref:model-7590b01907708bdb-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/strikeplate.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-24ca45cc3d5a3fc0]]
 === strutinsert - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1162,22 +1804,36 @@ endif::book-flag[]
 image::house-Kitchen/strutinsert.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-Kitchen/strutinsert.scad[]
-----
+xref:model-24ca45cc3d5a3fc0-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-Kitchen/strutinsert.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-RollHolder - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-aa54d5c2dc761b91]]
 === rollholder - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1185,17 +1841,27 @@ endif::book-flag[]
 image::house-RollHolder/rollholder.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-RollHolder/rollholder.scad[]
-----
+xref:model-aa54d5c2dc761b91-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-RollHolder/rollholder.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-27edee81159843ac]]
 === stopfen - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1203,22 +1869,36 @@ endif::book-flag[]
 image::house-RollHolder/stopfen.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-RollHolder/stopfen.scad[]
-----
+xref:model-27edee81159843ac-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-RollHolder/stopfen.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-balcony - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-94afe2a76d59316d]]
 === andersonMount - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1226,17 +1906,27 @@ endif::book-flag[]
 image::house-balcony/andersonMount.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-balcony/andersonMount.scad[]
-----
+xref:model-94afe2a76d59316d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-balcony/andersonMount.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-3117db3ec15eadb7]]
 === balcony - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1244,17 +1934,27 @@ endif::book-flag[]
 image::house-balcony/balcony.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-balcony/balcony.scad[]
-----
+xref:model-3117db3ec15eadb7-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-balcony/balcony.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-391f6f983bbc1c5c]]
 === microshed - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1262,15 +1962,20 @@ endif::book-flag[]
 image::house-balcony/microshed.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-balcony/microshed.scad[]
-----
+xref:model-391f6f983bbc1c5c-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-balcony/microshed.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-cieling-spots - Project
 
@@ -1278,8 +1983,17 @@ endif::book-flag[]
 The spots for the ceiling in Howth needed replacing and the replacement spots had a few millimeters too little radius so that they didn't cover the hole properly in all places.
 The lamp ring was a quick fix that turned out quite well and looks good.
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-2e0a2bbbfa233375]]
 === lampRing - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 This object is not very complex and it's really just a few cylinders laid on top of one another with a few holes cut out for the lamp.
@@ -1288,22 +2002,36 @@ This object is not very complex and it's really just a few cylinders laid on top
 image::house-cieling-spots/lampRing.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-cieling-spots/lampRing.scad[]
-----
+xref:model-2e0a2bbbfa233375-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-cieling-spots/lampRing.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-desk - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-d64b5e7716d043e4]]
 === fastener - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This is a fastener for a writing Desk.
 The idea is to add a magnet to hold it up and to print it so that it does not require a bearing.
@@ -1323,22 +2051,36 @@ The idea is to add a magnet to hold it up and to print it so that it does not re
 image::house-desk/fastener.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-desk/fastener.scad[]
-----
+xref:model-d64b5e7716d043e4-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-desk/fastener.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-powercover - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-a7b3678ab66c73a8]]
 === corner-powercover - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1346,22 +2088,36 @@ endif::book-flag[]
 image::house-powercover/corner-powercover.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-powercover/corner-powercover.scad[]
-----
+xref:model-a7b3678ab66c73a8-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-powercover/corner-powercover.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-projector-control - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-28468cc2ca2e8398]]
 === Control-Electronics - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This is for a motorized projector screen (3m wide).
 
@@ -1414,17 +2170,27 @@ I have a further motor (with an offset axle) that I accidentally ordered that ma
 image::house-projector-control/Control-Electronics.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-projector-control/Control-Electronics.scad[]
-----
+xref:model-28468cc2ca2e8398-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-projector-control/Control-Electronics.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-526939eab1d1bb3e]]
 === lid - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 The original lid replacement I printed was needed to hold the existing blasted thing together at all.
@@ -1443,22 +2209,36 @@ Maybe adding a current sense probe or two might help there.... or not worth the 
 image::house-projector-control/lid.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-projector-control/lid.scad[]
-----
+xref:model-526939eab1d1bb3e-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-projector-control/lid.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-reolink-plate - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-c7719e148dbcb49d]]
 === doorbell-mount - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 Created to mount a reolink doorbell and make it more recognizable.
 
@@ -1466,22 +2246,36 @@ Created to mount a reolink doorbell and make it more recognizable.
 image::house-reolink-plate/doorbell-mount.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-reolink-plate/doorbell-mount.scad[]
-----
+xref:model-c7719e148dbcb49d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-reolink-plate/doorbell-mount.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == house-shutterholders - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-f49fe4ec4677616d]]
 === shutterholder - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1489,22 +2283,36 @@ endif::book-flag[]
 image::house-shutterholders/shutterholder.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./house-shutterholders/shutterholder.scad[]
-----
+xref:model-f49fe4ec4677616d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./house-shutterholders/shutterholder.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == knob - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-657058ef66448567]]
 === knob - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1512,22 +2320,36 @@ endif::book-flag[]
 image::knob/knob.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./knob/knob.scad[]
-----
+xref:model-657058ef66448567-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./knob/knob.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == laserRig - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-58b137cfecf4e320]]
 === cardholder - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1535,17 +2357,27 @@ endif::book-flag[]
 image::laserRig/cardholder.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./laserRig/cardholder.scad[]
-----
+xref:model-58b137cfecf4e320-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./laserRig/cardholder.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-e02a7ded53908e0e]]
 === laserMount - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1553,17 +2385,27 @@ endif::book-flag[]
 image::laserRig/laserMount.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./laserRig/laserMount.scad[]
-----
+xref:model-e02a7ded53908e0e-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./laserRig/laserMount.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-90ed4f8c22812838]]
 === upsmountpluscam - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1571,22 +2413,36 @@ endif::book-flag[]
 image::laserRig/upsmountpluscam.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./laserRig/upsmountpluscam.scad[]
-----
+xref:model-90ed4f8c22812838-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./laserRig/upsmountpluscam.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == magsafe - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-dcdb36c47e7f488a]]
 === magsafeMagnetRing - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1594,22 +2450,36 @@ endif::book-flag[]
 image::magsafe/magsafeMagnetRing.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./magsafe/magsafeMagnetRing.scad[]
-----
+xref:model-dcdb36c47e7f488a-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./magsafe/magsafeMagnetRing.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == micro-esp8266 - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-b01976d509bc6ae6]]
 === led-tester - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1617,22 +2487,36 @@ endif::book-flag[]
 image::micro-esp8266/led-tester.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./micro-esp8266/led-tester.scad[]
-----
+xref:model-b01976d509bc6ae6-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./micro-esp8266/led-tester.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == micro-led-Casing - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-d13b38cfed78ee26]]
 === CasingLED - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1640,17 +2524,27 @@ endif::book-flag[]
 image::micro-led-Casing/CasingLED.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./micro-led-Casing/CasingLED.scad[]
-----
+xref:model-d13b38cfed78ee26-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./micro-led-Casing/CasingLED.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-fc04ca6919cf1f3f]]
 === ledClip - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1658,22 +2552,36 @@ endif::book-flag[]
 image::micro-led-Casing/ledClip.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./micro-led-Casing/ledClip.scad[]
-----
+xref:model-fc04ca6919cf1f3f-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./micro-led-Casing/ledClip.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == midleton - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-d0c3c127bca509b5]]
 === internal-volume - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 the internal Volume of a presentation box to test ideas on.
 
@@ -1681,17 +2589,27 @@ the internal Volume of a presentation box to test ideas on.
 image::midleton/internal-volume.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./midleton/internal-volume.scad[]
-----
+xref:model-d0c3c127bca509b5-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./midleton/internal-volume.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-408cd437c64e294f]]
 === midletoninset - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1699,17 +2617,27 @@ endif::book-flag[]
 image::midleton/midletoninset.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./midleton/midletoninset.scad[]
-----
+xref:model-408cd437c64e294f-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./midleton/midletoninset.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-ebcb728fec11eff2]]
 === test - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1717,39 +2645,63 @@ endif::book-flag[]
 image::midleton/test.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./midleton/test.scad[]
-----
+xref:model-ebcb728fec11eff2-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./midleton/test.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == odroid-case - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-2625532c746e4438]]
 === container - Library
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 This is the Library for the case.
 I sourced the methods out so as to be able to re-use them better.
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./odroid-case/Library-container.scad[]
-----
+xref:model-2625532c746e4438-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./odroid-case/Library-container.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-9772ce646300d725]]
 === case - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 A case for an odroid handgeld console and accessories.
 
@@ -1759,15 +2711,20 @@ The edges are rounded and there are cutouts for the parts that protrude from the
 image::odroid-case/case.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./odroid-case/case.scad[]
-----
+xref:model-9772ce646300d725-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./odroid-case/case.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == openai - Project
 
@@ -1776,8 +2733,17 @@ And it does have limits.
 It's intersting to see that while it seems to know what an object might consist of it has a very hard time making the onject in any way accurate.
 In any case it's Interesting.
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-4b8cf7b7c690b660]]
 === esp8266case-chatgpt - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This one is also interesting in that it does some difference etc but it's really not a model of a case.
 It looks like it get's the basic premise of subtracting one thing from another etc.
@@ -1788,17 +2754,27 @@ Either way an interesting experimt which shows up the limitations of GPT models.
 image::openai/esp8266case-chatgpt.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./openai/esp8266case-chatgpt.scad[]
-----
+xref:model-4b8cf7b7c690b660-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./openai/esp8266case-chatgpt.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-4837588fc6602e36]]
 === solar-generator-chatgpt - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 This is also an interesting experiment.
 I asked chatGPT to make a solar generator openscad model and this came out.
@@ -1811,17 +2787,27 @@ In other words it's good at creating a structure but not so good at understandin
 image::openai/solar-generator-chatgpt.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./openai/solar-generator-chatgpt.scad[]
-----
+xref:model-4837588fc6602e36-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./openai/solar-generator-chatgpt.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-f9962c5e04144636]]
 === teacup-chatgpt - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 What chatGPT thinks a teacup could look like in openscad.
 It's interesting to see that it's sructured and syntacticly more or less correct but is also not a tea cup.
@@ -1830,22 +2816,36 @@ It's interesting to see that it's sructured and syntacticly more or less correct
 image::openai/teacup-chatgpt.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./openai/teacup-chatgpt.scad[]
-----
+xref:model-f9962c5e04144636-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./openai/teacup-chatgpt.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == printer-stuff - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-5ce1277a1c890dcb]]
 === AluminumExtrusionProfile - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1853,32 +2853,52 @@ endif::book-flag[]
 image::printer-stuff/AluminumExtrusionProfile.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./printer-stuff/AluminumExtrusionProfile.scad[]
-----
+xref:model-5ce1277a1c890dcb-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./printer-stuff/AluminumExtrusionProfile.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-516b6b72444d697c]]
 === AluminumExtrusionProfile - Library
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./printer-stuff/Library-AluminumExtrusionProfile.scad[]
-----
+xref:model-516b6b72444d697c-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./printer-stuff/Library-AluminumExtrusionProfile.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-85b48ac079ace664]]
 === bcn3d-cam-mount - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1886,17 +2906,27 @@ endif::book-flag[]
 image::printer-stuff/bcn3d-cam-mount.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./printer-stuff/bcn3d-cam-mount.scad[]
-----
+xref:model-85b48ac079ace664-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./printer-stuff/bcn3d-cam-mount.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-20895cde9ce06257]]
 === ender3-led-mount - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1904,17 +2934,27 @@ endif::book-flag[]
 image::printer-stuff/ender3-led-mount.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./printer-stuff/ender3-led-mount.scad[]
-----
+xref:model-20895cde9ce06257-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./printer-stuff/ender3-led-mount.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-b1c9e8baadeb0e9b]]
 === spool - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1922,15 +2962,20 @@ endif::book-flag[]
 image::printer-stuff/spool.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./printer-stuff/spool.scad[]
-----
+xref:model-b1c9e8baadeb0e9b-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./printer-stuff/spool.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == rePhone - Project
 
@@ -1940,8 +2985,17 @@ endif::book-flag[]
 * Scad file also as holder for stls from thingiverse
 * Reference material only for now
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-2a2bb617b5923d85]]
 === RePhone_ALL - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1949,17 +3003,27 @@ endif::book-flag[]
 image::rePhone/RePhone_ALL.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./rePhone/RePhone_ALL.scad[]
-----
+xref:model-2a2bb617b5923d85-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./rePhone/RePhone_ALL.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-6e6fe6f71f5ab5b0]]
 === RePhone_handset - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1967,17 +3031,27 @@ endif::book-flag[]
 image::rePhone/RePhone_handset.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./rePhone/RePhone_handset.scad[]
-----
+xref:model-6e6fe6f71f5ab5b0-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./rePhone/RePhone_handset.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-75cb4af386c9c56e]]
 === xadow - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -1985,22 +3059,36 @@ endif::book-flag[]
 image::rePhone/xadow.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./rePhone/xadow.scad[]
-----
+xref:model-75cb4af386c9c56e-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./rePhone/xadow.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == schuko - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-28b7a8144f9d0cee]]
 === plug2 - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -2008,17 +3096,27 @@ endif::book-flag[]
 image::schuko/plug2.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./schuko/plug2.scad[]
-----
+xref:model-28b7a8144f9d0cee-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./schuko/plug2.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-b899ad2bd42ccc2d]]
 === schuko-plug - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -2026,17 +3124,27 @@ endif::book-flag[]
 image::schuko/schuko-plug.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./schuko/schuko-plug.scad[]
-----
+xref:model-b899ad2bd42ccc2d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./schuko/schuko-plug.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-686c1a7e74e0d22d]]
 === schuko - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -2044,27 +3152,36 @@ endif::book-flag[]
 image::schuko/schuko.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./schuko/schuko.scad[]
-----
+xref:model-686c1a7e74e0d22d-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./schuko/schuko.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
-== shutterholders - Project
 
-
-
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == tesa - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-54f52f90328825ae]]
 === tesa - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -2072,22 +3189,36 @@ endif::book-flag[]
 image::tesa/tesa.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./tesa/tesa.scad[]
-----
+xref:model-54f52f90328825ae-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./tesa/tesa.scad++[OpenSCAD source]
 endif::book-flag[]
 
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
 
 == thumb-screw - Project
 
 
 
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
 
+[[model-a87f9188ff9ffb49]]
 === Knurl - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
 
 
 
@@ -2095,14 +3226,15 @@ endif::book-flag[]
 image::thumb-screw/Knurl.png[]
 
 ifdef::book-flag[]
-.Openscad source
-----
-include::./thumb-screw/Knurl.scad[]
-----
+xref:model-a87f9188ff9ffb49-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./thumb-screw/Knurl.scad++[OpenSCAD source]
 endif::book-flag[]
+
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
 
 ifdef::book-flag[]
 :localdir: {openscad-parent-localdir}
