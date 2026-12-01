@@ -76,6 +76,114 @@ ifdef::backend-pdf[]
 <<<
 endif::backend-pdf[]
 
+== Ext-ThingsByOthers - Project
+
+[[model-1893f387785ba870-source]]
+=== SQ11-15
+
+ifdef::book-flag[]
+xref:model-1893f387785ba870[Back to model]
+
+[source,openscad]
+----
+include::./Ext-ThingsByOthers/SQ11-15.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-1893f387785ba870++[Back to model] |
+link:++./Ext-ThingsByOthers/SQ11-15.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-7874c0814205baf4-source]]
+=== Terrain
+
+ifdef::book-flag[]
+xref:model-7874c0814205baf4[Back to model]
+
+[source,openscad]
+----
+include::./Ext-ThingsByOthers/Terrain.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-7874c0814205baf4++[Back to model] |
+link:++./Ext-ThingsByOthers/Terrain.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-a2dc66492f438683-source]]
+=== Topology
+
+ifdef::book-flag[]
+xref:model-a2dc66492f438683[Back to model]
+
+[source,openscad]
+----
+include::./Ext-ThingsByOthers/Topology.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-a2dc66492f438683++[Back to model] |
+link:++./Ext-ThingsByOthers/Topology.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-ebe01f7d4405eaeb-source]]
+=== notmine1
+
+ifdef::book-flag[]
+xref:model-ebe01f7d4405eaeb[Back to model]
+
+[source,openscad]
+----
+include::./Ext-ThingsByOthers/notmine1.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-ebe01f7d4405eaeb++[Back to model] |
+link:++./Ext-ThingsByOthers/notmine1.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-89d58a19abca0fd5-source]]
+=== velcro
+
+ifdef::book-flag[]
+xref:model-89d58a19abca0fd5[Back to model]
+
+[source,openscad]
+----
+include::./Ext-ThingsByOthers/velcro.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-89d58a19abca0fd5++[Back to model] |
+link:++./Ext-ThingsByOthers/velcro.scad++[OpenSCAD source]
+endif::book-flag[]
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
+
+== Ext-Vacuum-rig-adapter - Project
+
+[[model-237df331a278d96f-source]]
+=== Hose_Adaptor
+
+ifdef::book-flag[]
+xref:model-237df331a278d96f[Back to model]
+
+[source,openscad]
+----
+include::./Ext-Vacuum-rig-adapter/Hose_Adaptor.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-237df331a278d96f++[Back to model] |
+link:++./Ext-Vacuum-rig-adapter/Hose_Adaptor.scad++[OpenSCAD source]
+endif::book-flag[]
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
+
 == Models-and-toys - Project
 
 [[model-9cc030e2735af347-source]]
@@ -356,92 +464,6 @@ ifdef::backend-pdf[]
 <<<
 endif::backend-pdf[]
 
-== ThingsByOthers - Project
-
-[[model-a4380f9762964c9d-source]]
-=== SQ11-15
-
-ifdef::book-flag[]
-xref:model-a4380f9762964c9d[Back to model]
-
-[source,openscad]
-----
-include::./ThingsByOthers/SQ11-15.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-a4380f9762964c9d++[Back to model] |
-link:++./ThingsByOthers/SQ11-15.scad++[OpenSCAD source]
-endif::book-flag[]
-
-[[model-9072f82c99b55862-source]]
-=== Terrain
-
-ifdef::book-flag[]
-xref:model-9072f82c99b55862[Back to model]
-
-[source,openscad]
-----
-include::./ThingsByOthers/Terrain.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-9072f82c99b55862++[Back to model] |
-link:++./ThingsByOthers/Terrain.scad++[OpenSCAD source]
-endif::book-flag[]
-
-[[model-cdb62136fcfdac01-source]]
-=== Topology
-
-ifdef::book-flag[]
-xref:model-cdb62136fcfdac01[Back to model]
-
-[source,openscad]
-----
-include::./ThingsByOthers/Topology.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-cdb62136fcfdac01++[Back to model] |
-link:++./ThingsByOthers/Topology.scad++[OpenSCAD source]
-endif::book-flag[]
-
-[[model-27a77a7829941e54-source]]
-=== notmine1
-
-ifdef::book-flag[]
-xref:model-27a77a7829941e54[Back to model]
-
-[source,openscad]
-----
-include::./ThingsByOthers/notmine1.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-27a77a7829941e54++[Back to model] |
-link:++./ThingsByOthers/notmine1.scad++[OpenSCAD source]
-endif::book-flag[]
-
-[[model-59562e5fe5dd09d8-source]]
-=== velcro
-
-ifdef::book-flag[]
-xref:model-59562e5fe5dd09d8[Back to model]
-
-[source,openscad]
-----
-include::./ThingsByOthers/velcro.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-59562e5fe5dd09d8++[Back to model] |
-link:++./ThingsByOthers/velcro.scad++[OpenSCAD source]
-endif::book-flag[]
-
-ifdef::backend-pdf[]
-<<<
-endif::backend-pdf[]
-
 == VSAGCRD-Logo - Project
 
 [[model-04418599c061cdb4-source]]
@@ -458,28 +480,6 @@ endif::book-flag[]
 ifndef::book-flag[]
 link:++./index.adoc#model-04418599c061cdb4++[Back to model] |
 link:++./VSAGCRD-Logo/vsagcrd.scad++[OpenSCAD source]
-endif::book-flag[]
-
-ifdef::backend-pdf[]
-<<<
-endif::backend-pdf[]
-
-== Vacuum-rig-adapter - Project
-
-[[model-ccd01c7cc9492b48-source]]
-=== Hose_Adaptor
-
-ifdef::book-flag[]
-xref:model-ccd01c7cc9492b48[Back to model]
-
-[source,openscad]
-----
-include::./Vacuum-rig-adapter/Hose_Adaptor.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-ccd01c7cc9492b48++[Back to model] |
-link:++./Vacuum-rig-adapter/Hose_Adaptor.scad++[OpenSCAD source]
 endif::book-flag[]
 
 ifdef::backend-pdf[]
@@ -734,44 +734,6 @@ endif::book-flag[]
 ifndef::book-flag[]
 link:++./index.adoc#model-32f7b1fd572cd304++[Back to model] |
 link:++./cookie-press/star.scad++[OpenSCAD source]
-endif::book-flag[]
-
-ifdef::backend-pdf[]
-<<<
-endif::backend-pdf[]
-
-== fritzring - Project
-
-[[model-e8008e7eedc44868-source]]
-=== Freez-ring
-
-ifdef::book-flag[]
-xref:model-e8008e7eedc44868[Back to model]
-
-[source,openscad]
-----
-include::./fritzring/Freez-ring.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-e8008e7eedc44868++[Back to model] |
-link:++./fritzring/Freez-ring.scad++[OpenSCAD source]
-endif::book-flag[]
-
-[[model-4b819d523d204296-source]]
-=== fritzcolaadapter
-
-ifdef::book-flag[]
-xref:model-4b819d523d204296[Back to model]
-
-[source,openscad]
-----
-include::./fritzring/fritzcolaadapter.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-4b819d523d204296++[Back to model] |
-link:++./fritzring/fritzcolaadapter.scad++[OpenSCAD source]
 endif::book-flag[]
 
 ifdef::backend-pdf[]
@@ -1352,29 +1314,23 @@ ifdef::backend-pdf[]
 <<<
 endif::backend-pdf[]
 
-== magsafe - Project
+== micro-esp8266 - Project
 
-[[model-dcdb36c47e7f488a-source]]
-=== magsafeMagnetRing
+[[model-213d249778061eb3-source]]
+=== CasingLED
 
 ifdef::book-flag[]
-xref:model-dcdb36c47e7f488a[Back to model]
+xref:model-213d249778061eb3[Back to model]
 
 [source,openscad]
 ----
-include::./magsafe/magsafeMagnetRing.scad[]
+include::./micro-esp8266/CasingLED.scad[]
 ----
 endif::book-flag[]
 ifndef::book-flag[]
-link:++./index.adoc#model-dcdb36c47e7f488a++[Back to model] |
-link:++./magsafe/magsafeMagnetRing.scad++[OpenSCAD source]
+link:++./index.adoc#model-213d249778061eb3++[Back to model] |
+link:++./micro-esp8266/CasingLED.scad++[OpenSCAD source]
 endif::book-flag[]
-
-ifdef::backend-pdf[]
-<<<
-endif::backend-pdf[]
-
-== micro-esp8266 - Project
 
 [[model-b01976d509bc6ae6-source]]
 === led-tester
@@ -1390,44 +1346,6 @@ endif::book-flag[]
 ifndef::book-flag[]
 link:++./index.adoc#model-b01976d509bc6ae6++[Back to model] |
 link:++./micro-esp8266/led-tester.scad++[OpenSCAD source]
-endif::book-flag[]
-
-ifdef::backend-pdf[]
-<<<
-endif::backend-pdf[]
-
-== micro-led-Casing - Project
-
-[[model-d13b38cfed78ee26-source]]
-=== CasingLED
-
-ifdef::book-flag[]
-xref:model-d13b38cfed78ee26[Back to model]
-
-[source,openscad]
-----
-include::./micro-led-Casing/CasingLED.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-d13b38cfed78ee26++[Back to model] |
-link:++./micro-led-Casing/CasingLED.scad++[OpenSCAD source]
-endif::book-flag[]
-
-[[model-fc04ca6919cf1f3f-source]]
-=== ledClip
-
-ifdef::book-flag[]
-xref:model-fc04ca6919cf1f3f[Back to model]
-
-[source,openscad]
-----
-include::./micro-led-Casing/ledClip.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-fc04ca6919cf1f3f++[Back to model] |
-link:++./micro-led-Casing/ledClip.scad++[OpenSCAD source]
 endif::book-flag[]
 
 ifdef::backend-pdf[]
@@ -1574,6 +1492,108 @@ endif::book-flag[]
 ifndef::book-flag[]
 link:++./index.adoc#model-f9962c5e04144636++[Back to model] |
 link:++./openai/teacup-chatgpt.scad++[OpenSCAD source]
+endif::book-flag[]
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
+
+== parts - Project
+
+[[model-6864835ca469388d-source]]
+=== Freez-ring
+
+ifdef::book-flag[]
+xref:model-6864835ca469388d[Back to model]
+
+[source,openscad]
+----
+include::./parts/Freez-ring.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-6864835ca469388d++[Back to model] |
+link:++./parts/Freez-ring.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-9de3f04289d14fe5-source]]
+=== Knurl
+
+ifdef::book-flag[]
+xref:model-9de3f04289d14fe5[Back to model]
+
+[source,openscad]
+----
+include::./parts/Knurl.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-9de3f04289d14fe5++[Back to model] |
+link:++./parts/Knurl.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-bb01fadbae0853e4-source]]
+=== fritzcolaadapter
+
+ifdef::book-flag[]
+xref:model-bb01fadbae0853e4[Back to model]
+
+[source,openscad]
+----
+include::./parts/fritzcolaadapter.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-bb01fadbae0853e4++[Back to model] |
+link:++./parts/fritzcolaadapter.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-87481bfc277c76e0-source]]
+=== ledClip
+
+ifdef::book-flag[]
+xref:model-87481bfc277c76e0[Back to model]
+
+[source,openscad]
+----
+include::./parts/ledClip.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-87481bfc277c76e0++[Back to model] |
+link:++./parts/ledClip.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-60bc2b22ed321428-source]]
+=== magsafeMagnetRing
+
+ifdef::book-flag[]
+xref:model-60bc2b22ed321428[Back to model]
+
+[source,openscad]
+----
+include::./parts/magsafeMagnetRing.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-60bc2b22ed321428++[Back to model] |
+link:++./parts/magsafeMagnetRing.scad++[OpenSCAD source]
+endif::book-flag[]
+
+[[model-13c928de432a0f49-source]]
+=== tesa
+
+ifdef::book-flag[]
+xref:model-13c928de432a0f49[Back to model]
+
+[source,openscad]
+----
+include::./parts/tesa.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-13c928de432a0f49++[Back to model] |
+link:++./parts/tesa.scad++[OpenSCAD source]
 endif::book-flag[]
 
 ifdef::backend-pdf[]
@@ -1768,49 +1788,5 @@ endif::book-flag[]
 ifndef::book-flag[]
 link:++./index.adoc#model-686c1a7e74e0d22d++[Back to model] |
 link:++./schuko/schuko.scad++[OpenSCAD source]
-endif::book-flag[]
-
-ifdef::backend-pdf[]
-<<<
-endif::backend-pdf[]
-
-== tesa - Project
-
-[[model-54f52f90328825ae-source]]
-=== tesa
-
-ifdef::book-flag[]
-xref:model-54f52f90328825ae[Back to model]
-
-[source,openscad]
-----
-include::./tesa/tesa.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-54f52f90328825ae++[Back to model] |
-link:++./tesa/tesa.scad++[OpenSCAD source]
-endif::book-flag[]
-
-ifdef::backend-pdf[]
-<<<
-endif::backend-pdf[]
-
-== thumb-screw - Project
-
-[[model-a87f9188ff9ffb49-source]]
-=== Knurl
-
-ifdef::book-flag[]
-xref:model-a87f9188ff9ffb49[Back to model]
-
-[source,openscad]
-----
-include::./thumb-screw/Knurl.scad[]
-----
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./index.adoc#model-a87f9188ff9ffb49++[Back to model] |
-link:++./thumb-screw/Knurl.scad++[OpenSCAD source]
 endif::book-flag[]
 
