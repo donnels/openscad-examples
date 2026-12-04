@@ -16,7 +16,7 @@ piHoleCenter = piHoleFootprint/2 - [0, -2.6, 0]; // center the holes then move t
 piOffset = [0,10,0] ; //position the pi back from the center
 piHolePos = basePlateCenter - piHoleCenter + piOffset + [0,0,-2] ; // sink the holes
 piPCBPos = basePlateCenter + piOffset ;
-holderVar = [10,2,5] ; //tab length (symetrical "L"), tab strength, tab Height
+holderVar = [10,2,25] ; //tab length (symetrical "L"), tab strength, tab Height
 module cam(size,diff) {
     translate([size.x/2,diff.y/2,size.z/2]) {
         cube(size,center=true);     //the cam PCB
