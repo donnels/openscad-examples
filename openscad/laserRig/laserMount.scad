@@ -200,13 +200,13 @@ if (part == "card_insert") {
         onBurnCenter(insertSize) cardInsert();
 
     //inserted nfc bamboo card
-    onBurnCenter(cardDim) translate([0, 0, cardLedge]) color("yellow",1) roundedSlab(cardDim, cornerR);
+    *onBurnCenter(cardDim) translate([0, 0, cardLedge]) color("yellow",1) roundedSlab(cardDim, cornerR);
 
     //burn core (what the laser can really reach)
-    onBurnCenter(burnCore) color("red",.3) cube([burnCore.x, burnCore.y, basePlate.z]);
+    *onBurnCenter(burnCore) color("red",.3) cube([burnCore.x, burnCore.y, basePlate.z]);
 
     //engraver
-    translate([tab.y, tab.y, basePlate.z] + [wiggle/2, wiggle/2, wiggle]) color("red",.3) cube(k6Out-[wiggle, wiggle, 0]);
+    *translate([tab.y, tab.y, basePlate.z] + [wiggle/2, wiggle/2, wiggle]) color("red",.3) cube(k6Out-[wiggle, wiggle, 0]);
 
 
 }
