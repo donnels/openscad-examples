@@ -184,6 +184,28 @@ ifdef::backend-pdf[]
 <<<
 endif::backend-pdf[]
 
+== Grille-cypher - Project
+
+[[model-7fc3a4bb7ac3ffdb-source]]
+=== Grille-cypher
+
+ifdef::book-flag[]
+xref:model-7fc3a4bb7ac3ffdb[Back to model]
+
+[source,openscad]
+----
+include::./Grille-cypher/Grille-cypher.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-7fc3a4bb7ac3ffdb++[Back to model] |
+link:++./Grille-cypher/Grille-cypher.scad++[OpenSCAD source]
+endif::book-flag[]
+
+ifdef::backend-pdf[]
+<<<
+endif::backend-pdf[]
+
 == Models-and-toys - Project
 
 [[model-9cc030e2735af347-source]]
