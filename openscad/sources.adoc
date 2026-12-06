@@ -1284,6 +1284,22 @@ endif::backend-pdf[]
 
 == laserRig - Project
 
+[[model-45e720662d3bb030-source]]
+=== Library-pi-hardware-mockup
+
+ifdef::book-flag[]
+xref:model-45e720662d3bb030[Back to model]
+
+[source,openscad]
+----
+include::./laserRig/Library-pi-hardware-mockup.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-45e720662d3bb030++[Back to model] |
+link:++./laserRig/Library-pi-hardware-mockup.scad++[OpenSCAD source]
+endif::book-flag[]
+
 [[model-58b137cfecf4e320-source]]
 === cardholder
 

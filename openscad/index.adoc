@@ -2327,6 +2327,31 @@ ifdef::backend-pdf[]
 [%breakable]
 endif::backend-pdf[]
 
+[[model-45e720662d3bb030]]
+=== pi-hardware-mockup - Library
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
+
+
+
+ifdef::book-flag[]
+xref:model-45e720662d3bb030-source[OpenSCAD source]
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./laserRig/Library-pi-hardware-mockup.scad++[OpenSCAD source]
+endif::book-flag[]
+
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
 [[model-58b137cfecf4e320]]
 === cardholder - 3D Object
 
