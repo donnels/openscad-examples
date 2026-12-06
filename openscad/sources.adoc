@@ -1332,6 +1332,22 @@ link:++./index.adoc#model-e02a7ded53908e0e++[Back to model] |
 link:++./laserRig/laserMount.scad++[OpenSCAD source]
 endif::book-flag[]
 
+[[model-ba514e15639cc857-source]]
+=== pi-stack-mockup
+
+ifdef::book-flag[]
+xref:model-ba514e15639cc857[Back to model]
+
+[source,openscad]
+----
+include::./laserRig/pi-stack-mockup.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-ba514e15639cc857++[Back to model] |
+link:++./laserRig/pi-stack-mockup.scad++[OpenSCAD source]
+endif::book-flag[]
+
 [[model-90ed4f8c22812838-source]]
 === upsmountpluscam
 

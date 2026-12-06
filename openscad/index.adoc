@@ -2411,6 +2411,34 @@ ifdef::backend-pdf[]
 [%breakable]
 endif::backend-pdf[]
 
+[[model-ba514e15639cc857]]
+=== pi-stack-mockup - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
+
+
+
+.image
+image::laserRig/pi-stack-mockup.png[]
+
+ifdef::book-flag[]
+xref:model-ba514e15639cc857-source[OpenSCAD source]
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./laserRig/pi-stack-mockup.scad++[OpenSCAD source]
+endif::book-flag[]
+
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
 [[model-90ed4f8c22812838]]
 === upsmountpluscam - 3D Object
 
