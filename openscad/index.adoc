@@ -352,7 +352,19 @@ ifdef::backend-pdf[]
 --
 endif::backend-pdf[]
 
+Created for an Invitation to Blethchley Park.
 
+* 6 x 6 matrix.
+* 6 x 6 = 36.
+* 36 / 4 = 9 per rotation.
+* Text can be 36 chars max for one full block.
+* Once one opens one hole in thhe grille one must block the other 3 on 90, 180, and 270 degree rotations in the card.
+* In fact it might be a good maths practice thing for coord mirroring etc. for school maths.
+* The 0,0 is at the centre of the card in that case.
+* Could I suppose also be fun to do it with complex numbers.
+* Or vectors from the centre.
+
+Example text:: "BALD GEHT ES AB NACH BLETCHLEY PARK!"
 
 .image
 image::Grille-cypher/Grille-cypher.png[]
@@ -2333,6 +2345,34 @@ xref:model-58b137cfecf4e320-source[OpenSCAD source]
 endif::book-flag[]
 ifndef::book-flag[]
 link:++./laserRig/cardholder.scad++[OpenSCAD source]
+endif::book-flag[]
+
+ifdef::backend-pdf[]
+--
+endif::backend-pdf[]
+
+ifdef::backend-pdf[]
+[%breakable]
+endif::backend-pdf[]
+
+[[model-39090a94f4aaf9b6]]
+=== laserMount-old - 3D Object
+
+ifdef::backend-pdf[]
+[%unbreakable]
+--
+endif::backend-pdf[]
+
+
+
+.image
+image::laserRig/laserMount-old.png[]
+
+ifdef::book-flag[]
+xref:model-39090a94f4aaf9b6-source[OpenSCAD source]
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./laserRig/laserMount-old.scad++[OpenSCAD source]
 endif::book-flag[]
 
 ifdef::backend-pdf[]

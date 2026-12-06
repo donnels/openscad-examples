@@ -1300,6 +1300,22 @@ link:++./index.adoc#model-58b137cfecf4e320++[Back to model] |
 link:++./laserRig/cardholder.scad++[OpenSCAD source]
 endif::book-flag[]
 
+[[model-39090a94f4aaf9b6-source]]
+=== laserMount-old
+
+ifdef::book-flag[]
+xref:model-39090a94f4aaf9b6[Back to model]
+
+[source,openscad]
+----
+include::./laserRig/laserMount-old.scad[]
+----
+endif::book-flag[]
+ifndef::book-flag[]
+link:++./index.adoc#model-39090a94f4aaf9b6++[Back to model] |
+link:++./laserRig/laserMount-old.scad++[OpenSCAD source]
+endif::book-flag[]
+
 [[model-e02a7ded53908e0e-source]]
 === laserMount
 
