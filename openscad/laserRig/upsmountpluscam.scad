@@ -16,7 +16,7 @@ piHoleCenter = piHoleFootprint/2 - [0, -2.6, 0]; // center the holes then move t
 piOffset = [0,10,0] ; //position the pi back from the center
 piHolePos = basePlateCenter - piHoleCenter + piOffset + [0,0,-2] ; // sink the holes
 piPCBPos = basePlateCenter + piOffset ;
-holderVar = [10,2,25] ; //tab length (symetrical "L"), tab strength, tab Height
+holderVar = [10,4,25] ; //tab length (symetrical "L"), tab strength, tab Height
 module cam(size,diff) {
     translate([size.x/2,diff.y/2,size.z/2]) {
         cube(size,center=true);     //the cam PCB
@@ -59,3 +59,18 @@ translate([basePlate.x/2-camPCB.x/2,0,basePlate.z]) {
     }
 }
 translate(piPCBPos) holder(piPCBFootprint,holderVar);
+
+module camPlate () {
+    difference() {
+        plateThick = 1 ;
+        camCableW = 15 ; camCableH = 1 ; camCableHoff = 15 ;
+        cube([piPCBFootprint.x, plateThick, holderVar.z]);
+        translate([piPCBFootprint.x/2 -camCableW/2, -wiggle/2, camCableHoff]) cube([camCableW, plateThick + wiggle, camCableH]);
+    }
+}
+
+//draft front plate pending honeycomb or similar
+translate([basePlate.x/2-piPCBFootprint.x/2,21.5,basePlate.z]) camPlate();
+    
+    
+    
