@@ -2321,7 +2321,12 @@ endif::backend-pdf[]
 
 == laserRig - Project
 
+Models for a Wainlux K6 laser rig, including a base and jig for engraving
+patterns on credit-card-sized NFC cards, and mock-ups of the Pi controller
+hardware.
 
+The controller stack consists of a UPS-Lite, Raspberry Pi Zero 1 W,
+LAFVIN display/audio HAT, and an external Pi Camera 1.3.
 
 ifdef::backend-pdf[]
 [%breakable]
@@ -2388,11 +2393,7 @@ ifdef::backend-pdf[]
 --
 endif::backend-pdf[]
 
-Thes models are for a waiblux K6 to birn patterns in nfc credit card sized cards.
 
-one item needs adding:
-
-* link:https://a.aliexpress.com/_EH5Aek2[]
 
 .image
 image::laserRig/laserMount.png[]
