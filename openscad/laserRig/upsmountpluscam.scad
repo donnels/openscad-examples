@@ -70,7 +70,7 @@ module camPlate () {
 }
 
 //draft front plate pending honeycomb or similar
-translate([basePlate.x/2-piPCBFootprint.x/2,21.5,basePlate.z]) camPlate();
+*translate([basePlate.x/2-piPCBFootprint.x/2,21.5,basePlate.z]) camPlate();
     
     
     
