@@ -2380,34 +2380,6 @@ ifdef::backend-pdf[]
 [%breakable]
 endif::backend-pdf[]
 
-[[model-39090a94f4aaf9b6]]
-=== laserMount-old - 3D Object
-
-ifdef::backend-pdf[]
-[%unbreakable]
---
-endif::backend-pdf[]
-
-
-
-.image
-image::laserRig/laserMount-old.png[]
-
-ifdef::book-flag[]
-xref:model-39090a94f4aaf9b6-source[OpenSCAD source]
-endif::book-flag[]
-ifndef::book-flag[]
-link:++./laserRig/laserMount-old.scad++[OpenSCAD source]
-endif::book-flag[]
-
-ifdef::backend-pdf[]
---
-endif::backend-pdf[]
-
-ifdef::backend-pdf[]
-[%breakable]
-endif::backend-pdf[]
-
 [[model-e02a7ded53908e0e]]
 === laserMount - 3D Object
 
